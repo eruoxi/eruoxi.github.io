@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 11月29日：掠过海面
+#### 俯瞰挪威特罗姆瑟的索马若伊大桥（© Roberto Moiola/Sysaworld/Getty Images）
+
+![掠过海面](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_800x480.jpg&rf=LaDigue_800x480.jpg "掠过海面")
+
+索马若伊大桥在路灯照耀下横跨狭窄的挪威海海峡，是通往同名渔岛的唯一公路。远远望去，白沙滩和碧绿海水或许会让你以为身处热带。但索马若伊岛位于北极圈以北，桥下流淌的是冰冷的海水。
+
+极光的淡绿色光芒来自受激的氧原子；氧原子发出的红光通常出现在大气层更高处。
+
+[Bing搜索](https://cn.bing.com/search?q=%e7%b4%a2%e9%a9%ac%e8%8b%a5%e4%bc%8a%e5%b2%9b+%e6%8c%aa%e5%a8%81&form=hpcapt&filters=HpDate:"20261128_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 29")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261129_SommaroyBridge"&FORM=HPQUIZ "必应主页测验 2026 11月 29")
+[下载480](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_800x480.jpg&rf=LaDigue_800x480.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
+[下载720](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1280x720.jpg&rf=LaDigue_1280x720.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
+[下载1080](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
+[下载UHD](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&rf=LaDigue_UHD.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
+
+---
 ### 11月28日：跨越时光的桥梁
 #### 捷克布拉格老城区与伏尔塔瓦河（© Lara_Uhryn/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_1280x720.jpg&rf=LaDigue_1280x720.jpg "覆霜的红叶杜鹃")
 [下载1080](https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "覆霜的红叶杜鹃")
 [下载UHD](https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_UHD.jpg&rf=LaDigue_UHD.jpg "覆霜的红叶杜鹃")
-
----
-### 11月14日：唯有向上发展
-#### 中国香港维多利亚港（© Juan Romero/Cavan Images）
-
-![唯有向上发展](https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_800x480.jpg&rf=LaDigue_800x480.jpg "唯有向上发展")
-
-欢迎来到香港，这里拥有全球最多的摩天大楼。图中的高楼耸立在维多利亚港上方，港口水深，使香港得以发展成为繁忙的贸易港。自19世纪40年代起，载着茶叶、丝绸和其他货物的船只便在这里往来；第二次世界大战后的几十年间，经济增长急剧加速，带动了建筑业的繁荣。港口与山丘之间可用的平地有限，开发商只得向上建造，塑造了这片独具特色的天际线。2026年，香港有569栋高度超过492英尺的建筑，比任何其他城市都多。
-
-“幻彩咏香江”通常于晚上8点上演，以音乐配合维多利亚港上空的激光和探照灯光束。
-
-[Bing搜索](https://cn.bing.com/search?q=%e4%b8%ad%e5%9b%bd%e9%a6%99%e6%b8%af%e7%bb%b4%e5%a4%9a%e5%88%a9%e4%ba%9a%e6%b8%af&form=hpcapt&filters=HpDate:"20261113_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 14")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261114_BlueHK"&FORM=HPQUIZ "必应主页测验 2026 11月 14")
-[下载480](https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_800x480.jpg&rf=LaDigue_800x480.jpg "中国香港维多利亚港")
-[下载720](https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_1280x720.jpg&rf=LaDigue_1280x720.jpg "中国香港维多利亚港")
-[下载1080](https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "中国香港维多利亚港")
-[下载UHD](https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg&rf=LaDigue_UHD.jpg "中国香港维多利亚港")
 
 ---
