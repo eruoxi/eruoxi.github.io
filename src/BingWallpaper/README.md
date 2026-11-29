@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 11月30日：滑移中的斯凯岛
+#### 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰（© Matt Anderson Photography/Getty Images）
+
+![滑移中的斯凯岛](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_800x480.jpg&rf=LaDigue_800x480.jpg "滑移中的斯凯岛")
+
+圣安德鲁日快乐！值此苏格兰节日，我们来欣赏斯凯岛上一片宛如异世的景观，它由古老的山体滑坡塑造。数百万年前，厚重的熔岩层覆盖在较软的黏土和岩石之上，随后逐渐向海边滑移，在斯凯岛最北端的特罗特尼什半岛留下陡坡、隐秘的高地和嶙峋的岩石。
+
+相传圣鲁尔将圣安德鲁的圣物从希腊带到苏格兰，并在如今圣安德鲁斯镇附近遭遇海难。
+
+[Bing搜索](https://cn.bing.com/search?q=%e8%8b%8f%e6%a0%bc%e5%85%b0%e6%96%af%e5%87%af%e5%b2%9b%e7%89%b9%e7%bd%97%e7%89%b9%e5%b0%bc%e4%bb%80%e5%8d%8a%e5%b2%9b&form=hpcapt&filters=HpDate:"20261129_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 30")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261130_QuiraingSkye"&FORM=HPQUIZ "必应主页测验 2026 11月 30")
+[下载480](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_800x480.jpg&rf=LaDigue_800x480.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
+[下载720](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1280x720.jpg&rf=LaDigue_1280x720.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
+[下载1080](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&rf=LaDigue_UHD.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
+
+---
 ### 11月29日：掠过海面
 #### 俯瞰挪威特罗姆瑟的索马若伊大桥（© Roberto Moiola/Sysaworld/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_1280x720.jpg&rf=LaDigue_1280x720.jpg "美国新墨西哥州吉拉悬崖民居国家纪念地")
 [下载1080](https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "美国新墨西哥州吉拉悬崖民居国家纪念地")
 [下载UHD](https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg&rf=LaDigue_UHD.jpg "美国新墨西哥州吉拉悬崖民居国家纪念地")
-
----
-### 11月15日：霜染枝叶
-#### 覆霜的红叶杜鹃（© avoferten/Shutterstock）
-
-![霜染枝叶](https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_800x480.jpg&rf=LaDigue_800x480.jpg "霜染枝叶")
-
-随着秋天的第一场霜降临南方，冰晶在常绿灌木的叶片上凝结，就像这株杜鹃。春日花朵的粉色、橙色和黄色早已褪去，但新的色彩盛宴即将上演：绿色的叶片渐渐变成深浅不一的红色和紫色。对植物而言，这些新形成的色素能在气温下降时保护叶片；对园丁而言，白霜映衬下则是一幅绚丽的秋日景象。春天到来时，新芽会让灌木重披绿装，缤纷的色彩轮回也将重新开始。
-
-使杜鹃叶片呈现红色或紫色的色素叫作花青素。
-
-[Bing搜索](https://cn.bing.com/search?q=%e6%9d%9c%e9%b9%83%e8%8a%b1&form=hpcapt&filters=HpDate:"20261114_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 15")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261115_FirstFrost"&FORM=HPQUIZ "必应主页测验 2026 11月 15")
-[下载480](https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_800x480.jpg&rf=LaDigue_800x480.jpg "覆霜的红叶杜鹃")
-[下载720](https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_1280x720.jpg&rf=LaDigue_1280x720.jpg "覆霜的红叶杜鹃")
-[下载1080](https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "覆霜的红叶杜鹃")
-[下载UHD](https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_UHD.jpg&rf=LaDigue_UHD.jpg "覆霜的红叶杜鹃")
 
 ---
