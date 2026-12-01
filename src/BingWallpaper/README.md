@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月01日：帝企鹅的家园
+#### 帝企鹅，毛德皇后地，南极洲（© Stefan Christmann/Nature Picture Library）
+
+![帝企鹅的家园](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_800x480.jpg&rf=LaDigue_800x480.jpg "帝企鹅的家园")
+
+还有谁比这群帝企鹅更适合向我们送上南极洲日的祝福？它们是这片冰封大陆最具代表性的物种之一。人类在这里的活动仅限于科考站和考察任务，而帝企鹅早已学会适应南极洲严酷的气候。浓密的羽毛和厚厚的脂肪层帮它们御寒。这群善于合作的伙伴还懂得分享温暖：它们挤成一团，不断轮换位置，让每只企鹅都有机会待在最暖和的中央。
+
+雄性帝企鹅将唯一的一枚蛋放在脚上孵化65至75天，期间禁食，直到雏鸟破壳。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%8d%97%e6%9e%81%e6%b4%b2%e6%97%a5&form=hpcapt&filters=HpDate:"20261130_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 1")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261201_EmperorAntarctica"&FORM=HPQUIZ "必应主页测验 2026 12月 1")
+[下载480](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_800x480.jpg&rf=LaDigue_800x480.jpg "帝企鹅，毛德皇后地，南极洲")
+[下载720](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1280x720.jpg&rf=LaDigue_1280x720.jpg "帝企鹅，毛德皇后地，南极洲")
+[下载1080](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "帝企鹅，毛德皇后地，南极洲")
+[下载UHD](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&rf=LaDigue_UHD.jpg "帝企鹅，毛德皇后地，南极洲")
+
+---
 ### 11月30日：滑移中的斯凯岛
 #### 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰（© Matt Anderson Photography/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_1280x720.jpg&rf=LaDigue_1280x720.jpg "雪松林步道，冰川国家公园，蒙大拿州，美国")
 [下载1080](https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "雪松林步道，冰川国家公园，蒙大拿州，美国")
 [下载UHD](https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_UHD.jpg&rf=LaDigue_UHD.jpg "雪松林步道，冰川国家公园，蒙大拿州，美国")
-
----
-### 11月16日：历经岁月，屹立不倒
-#### 美国新墨西哥州吉拉悬崖民居国家纪念地（© Chiara Salvadori/Getty Images）
-
-![历经岁月，屹立不倒](https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_800x480.jpg&rf=LaDigue_800x480.jpg "历经岁月，屹立不倒")
-
-壮丽的景色和坚实的岩石地基，是这些嵌在新墨西哥州悬崖上的古老民居的魅力所在。游牧者早已将崖居溪上方的天然洞穴用作临时栖身之所，但真正将这里当作家园的，是美洲原住民莫戈隆文化的族人。考古学家认为，他们在13世纪70至80年代，于五处岩穴中建造了数十个房间。这里一度同时住着多达15个家庭；他们在此抚养子女、制作陶器，俯瞰肥沃的吉拉河谷，并在那里种植作物、狩猎野生动物。大约在1300年，莫戈隆人出于未知原因离开，留下了美国西南部最重要的考古遗址之一。1907年11月16日，西奥多·罗斯福总统将此地指定为吉拉悬崖民居国家纪念地，帮助确保它得到保护，留存给后代。
-
-吉拉悬崖民居的原始屋顶木梁至今仍保存着；木梁的年轮帮助考古学家确定这些古老建筑的年代。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%90%89%e6%8b%89%e6%82%ac%e5%b4%96%e6%b0%91%e5%b1%85%e5%9b%bd%e5%ae%b6%e7%ba%aa%e5%bf%b5%e5%9c%b0&form=hpcapt&filters=HpDate:"20261115_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 16")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261116_GilaCliff"&FORM=HPQUIZ "必应主页测验 2026 11月 16")
-[下载480](https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_800x480.jpg&rf=LaDigue_800x480.jpg "美国新墨西哥州吉拉悬崖民居国家纪念地")
-[下载720](https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_1280x720.jpg&rf=LaDigue_1280x720.jpg "美国新墨西哥州吉拉悬崖民居国家纪念地")
-[下载1080](https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "美国新墨西哥州吉拉悬崖民居国家纪念地")
-[下载UHD](https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg&rf=LaDigue_UHD.jpg "美国新墨西哥州吉拉悬崖民居国家纪念地")
 
 ---
