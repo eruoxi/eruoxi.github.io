@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月02日：瓦莱塔的黎明
+#### 瓦莱塔历史名城，马耳他（© RudyBalasko/Getty Images）
+
+![瓦莱塔的黎明](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_800x480.jpg&rf=LaDigue_800x480.jpg "瓦莱塔的黎明")
+
+堡垒之城瓦莱塔高踞马耳他海岸，四周雄伟的城墙从地中海边拔地而起。
+
+尽管瓦莱塔地处多丘陵的半岛，16世纪的军事工程师仍为这座城市规划了整齐的网格状街道。
+
+[Bing搜索](https://cn.bing.com/search?q=%e7%93%a6%e8%8e%b1%e5%a1%94+%e9%a9%ac%e8%80%b3%e4%bb%96&form=hpcapt&filters=HpDate:"20261201_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 2")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261202_ValettaSunrise"&FORM=HPQUIZ "必应主页测验 2026 12月 2")
+[下载480](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_800x480.jpg&rf=LaDigue_800x480.jpg "瓦莱塔历史名城，马耳他")
+[下载720](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1280x720.jpg&rf=LaDigue_1280x720.jpg "瓦莱塔历史名城，马耳他")
+[下载1080](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "瓦莱塔历史名城，马耳他")
+[下载UHD](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&rf=LaDigue_UHD.jpg "瓦莱塔历史名城，马耳他")
+
+---
 ### 12月01日：帝企鹅的家园
 #### 帝企鹅，毛德皇后地，南极洲（© Stefan Christmann/Nature Picture Library）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_1280x720.jpg&rf=LaDigue_1280x720.jpg "一对仓鸮")
 [下载1080](https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "一对仓鸮")
 [下载UHD](https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_UHD.jpg&rf=LaDigue_UHD.jpg "一对仓鸮")
-
----
-### 11月17日：走进广阔的大自然
-#### 雪松林步道，冰川国家公园，蒙大拿州，美国（© DBushue Photography/Getty Images）
-
-![走进广阔的大自然](https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_800x480.jpg&rf=LaDigue_800x480.jpg "走进广阔的大自然")
-
-全国徒步日快乐！是时候呼吸清爽的秋日空气，走进广阔的大自然了。今天的图片展示的是蒙大拿州冰川国家公园的雪松林步道；公园内的徒步步道总长达700英里。这条长0.9英里的环形步道设有高架栈道，穿行于北美乔柏和铁杉属树木之间。公园拥有适合不同能力水平游客的路线，沿途可欣赏高山湖泊、野花草甸、山口，以及一直延伸至加拿大边境的荒野。不过，即使家门口没有壮丽风景，随着白昼渐短，沿着绿树成荫的街道散散步，也能轻松庆祝这个日子，享受出门走走的益处。
-
-在冰川国家公园的雪松林步道，游客可观赏雪崩峡谷，并在雪崩溪附近留意聆听美洲河乌的鸣声。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%86%b0%e5%b7%9d%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad%e7%9a%84%e9%9b%aa%e6%9d%be%e6%9e%97%e6%ad%a5%e9%81%93&form=hpcapt&filters=HpDate:"20261116_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 17")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261117_TrailCedars"&FORM=HPQUIZ "必应主页测验 2026 11月 17")
-[下载480](https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_800x480.jpg&rf=LaDigue_800x480.jpg "雪松林步道，冰川国家公园，蒙大拿州，美国")
-[下载720](https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_1280x720.jpg&rf=LaDigue_1280x720.jpg "雪松林步道，冰川国家公园，蒙大拿州，美国")
-[下载1080](https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "雪松林步道，冰川国家公园，蒙大拿州，美国")
-[下载UHD](https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_UHD.jpg&rf=LaDigue_UHD.jpg "雪松林步道，冰川国家公园，蒙大拿州，美国")
 
 ---
