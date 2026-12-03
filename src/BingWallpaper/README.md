@@ -1,4 +1,38 @@
 ## Bing Wallpaper(最近15天)
+### 12月04日：让野外的斑点身影长存
+#### 雌猎豹与幼崽，桑布鲁地区，肯尼亚（© Andy Rouse/Nature Picture Library）
+
+![让野外的斑点身影长存](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_800x480.jpg&rf=LaDigue_800x480.jpg "让野外的斑点身影长存")
+
+猎豹是世界上跑得最快的陆地动物，身体构造天生适合疾驰。它们身形修长，爪子可部分伸缩，长腿和长尾有助于保持平衡、抓牢地面并急速转弯。它们只需短短几秒就能从静止加速到每小时60英里（约97公里），比许多跑车还快。猎豹不会吼叫，而是通过啁啾声、呼噜声、低吼和尖叫交流；这些声音在数英里外也能听到。猎豹如此非凡，却也是世界上最濒危的大型猫科动物之一。
+
+全速奔跑时，猎豹每一步可跨越6至7米，步幅远超其身长，因而能以大跨步迅速前进。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%9b%bd%e9%99%85%e7%8c%8e%e8%b1%b9%e6%97%a5&form=hpcapt&filters=HpDate:"20261203_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 4")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261204_CheetahLove"&FORM=HPQUIZ "必应主页测验 2026 12月 4")
+[下载480](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_800x480.jpg&rf=LaDigue_800x480.jpg "雌猎豹与幼崽，桑布鲁地区，肯尼亚")
+[下载720](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1280x720.jpg&rf=LaDigue_1280x720.jpg "雌猎豹与幼崽，桑布鲁地区，肯尼亚")
+[下载1080](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "雌猎豹与幼崽，桑布鲁地区，肯尼亚")
+[下载UHD](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&rf=LaDigue_UHD.jpg "雌猎豹与幼崽，桑布鲁地区，肯尼亚")
+
+---
+### 12月03日：扎根历史
+#### 拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度（© Vincent Grafhorst/Minden Pictures）
+
+![扎根历史](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_800x480.jpg&rf=LaDigue_800x480.jpg "扎根历史")
+
+在伦滕波尔国家公园深处，孟加拉榕扎下根来。其他树木从地面向上生长，而榕树的种子却由过往的鸟儿播撒，落在树枝、建筑或遗迹上萌发。随后，它们的气生根向地面伸展，逐渐长粗，成为支撑枝条的树干。这样，榕树便能向四周延展，覆盖广阔区域，为野生动物提供果实和栖身之所，也为人们带来荫凉。
+
+孟加拉榕依靠微小的梅森榕小蜂（Eupristina masoni）传粉；除了醒目的气生根，它们还与这种昆虫有着密切的共生关系。
+
+[Bing搜索](https://cn.bing.com/search?q=%e4%bc%a6%e6%bb%95%e6%b3%a2%e5%b0%94%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&filters=HpDate:"20261202_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 3")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261203_FicasBenghalensis"&FORM=HPQUIZ "必应主页测验 2026 12月 3")
+[下载480](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_800x480.jpg&rf=LaDigue_800x480.jpg "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度")
+[下载720](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1280x720.jpg&rf=LaDigue_1280x720.jpg "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度")
+[下载1080](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度")
+[下载UHD](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&rf=LaDigue_UHD.jpg "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度")
+
+---
 ### 12月02日：瓦莱塔的黎明
 #### 瓦莱塔历史名城，马耳他（© RudyBalasko/Getty Images）
 
@@ -218,39 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_1280x720.jpg&rf=LaDigue_1280x720.jpg "正在潜水的座头鲸，挪威北部特罗姆斯的克瓦尔岛")
 [下载1080](https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "正在潜水的座头鲸，挪威北部特罗姆斯的克瓦尔岛")
 [下载UHD](https://cn.bing.com/th?id=OHR.Megaptera_ZH-CN3361807823_UHD.jpg&rf=LaDigue_UHD.jpg "正在潜水的座头鲸，挪威北部特罗姆斯的克瓦尔岛")
-
----
-### 11月19日：思想在此成形
-#### 雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学（© Todamo/Shutterstock）
-
-![思想在此成形](https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_800x480.jpg&rf=LaDigue_800x480.jpg "思想在此成形")
-
-今天是世界哲学日，思想家们齐聚一堂，探讨人生中永恒的谜题。为庆祝这一节日，今天的图片展示了位于德国法兰克福的法兰克福歌德大学的雕塑《知识之躯》：来自八种不同文字体系的钢制字母被塑造成一个人形。西班牙艺术家豪梅·普兰萨解释道：‘我们的身体是精神的家园，是思想栖居的地方。’在世界哲学日，我们都受到鼓励，去超越简单的答案，探索塑造我们自身和周围世界的问题。
-
-豪梅·普兰萨的《知识之躯》于2009年受法兰克福歌德大学委托，以彩绘不锈钢制成，尺寸为800×526× 526厘米。
-
-[Bing搜索](https://cn.bing.com/search?q=%e4%b8%96%e7%95%8c%e5%93%b2%e5%ad%a6%e6%97%a5&form=hpcapt&filters=HpDate:"20261118_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 19")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261119_KnowledgeSculpture"&FORM=HPQUIZ "必应主页测验 2026 11月 19")
-[下载480](https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_800x480.jpg&rf=LaDigue_800x480.jpg "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学")
-[下载720](https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_1280x720.jpg&rf=LaDigue_1280x720.jpg "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学")
-[下载1080](https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学")
-[下载UHD](https://cn.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_UHD.jpg&rf=LaDigue_UHD.jpg "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学")
-
----
-### 11月18日：从黄昏狩猎到黎明
-#### 一对仓鸮（© Zahoor Salmi/Getty Images）
-
-![从黄昏狩猎到黎明](https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_800x480.jpg&rf=LaDigue_800x480.jpg "从黄昏狩猎到黎明")
-
-沐浴在傍晚光线中的这对仓鸮，正等待狩猎开始。夜幕降临时，这些猛禽便迅速行动，倾听鼠类和田鼠类在草丛或落叶中发出的细微动静。它们心形的面庞有助于将声音汇集到耳朵，使其听觉跻身动物界最敏锐的行列。这让它们能在黑暗中精准定位猎物，然后悄无声息地俯冲而下，柔软的羽毛掩盖了它们靠近的声响。秋天，年轻的仓鸮会离开巢穴，寻找自己的领地。随着夜晚变长，你可能会在傍晚更早地看到它们掠过田野，寻找晚餐。
-
-仓鸮不会发出‘咕咕’声；它们会发出令人毛骨悚然的尖叫声，这或许解释了为什么它们被视为厄运的预兆。
-
-[Bing搜索](https://cn.bing.com/search?q=%e4%bb%93%e9%b8%ae&form=hpcapt&filters=HpDate:"20261117_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 18")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261118_BarnOwlsUnite"&FORM=HPQUIZ "必应主页测验 2026 11月 18")
-[下载480](https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_800x480.jpg&rf=LaDigue_800x480.jpg "一对仓鸮")
-[下载720](https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_1280x720.jpg&rf=LaDigue_1280x720.jpg "一对仓鸮")
-[下载1080](https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "一对仓鸮")
-[下载UHD](https://cn.bing.com/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291_UHD.jpg&rf=LaDigue_UHD.jpg "一对仓鸮")
 
 ---
