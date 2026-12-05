@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月06日：童话般的全景
+#### 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利（© ZoltanGabor/Getty Images）
+
+![童话般的全景](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_800x480.jpg&rf=LaDigue_800x480.jpg "童话般的全景")
+
+渔人堡高踞多瑙河畔，坐落于历史悠久的布达城堡区。从这里可以饱览布达佩斯的风光；该区是联合国教科文组织世界遗产的一部分。这座中世纪风格的建筑建于1895年至1902年，为纪念匈牙利建国一千周年而修建。它的七座塔楼象征着与公元895年匈牙利建国有关的马扎尔部落首领。在今天的图片中，渔人堡宛如童话世界里的石塔隔着蜿蜒的多瑙河，遥望醒目的匈牙利国会大厦。暮色中的布达佩斯沐浴在绚丽的晚霞下，呈现出梦幻般的电影画面。
+
+渔人堡城墙下藏着圣米迦勒礼拜堂，这座隐秘圣所的部分墙体可追溯至中世纪。
+
+[Bing搜索](https://cn.bing.com/search?q=%e6%b8%94%e4%ba%ba%e5%a0%a1&form=hpcapt&filters=HpDate:"20261205_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 6")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261206_BlueDanube"&FORM=HPQUIZ "必应主页测验 2026 12月 6")
+[下载480](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_800x480.jpg&rf=LaDigue_800x480.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
+[下载720](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1280x720.jpg&rf=LaDigue_1280x720.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
+[下载1080](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
+[下载UHD](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&rf=LaDigue_UHD.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
+
+---
 ### 12月05日：水岸边的生命
 #### 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国（© Diana Robinson Photography/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_1280x720.jpg&rf=LaDigue_1280x720.jpg "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂")
 [下载1080](https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂")
 [下载UHD](https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg&rf=LaDigue_UHD.jpg "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂")
-
----
-### 11月21日：陶瓦屋顶下的梦
-#### 法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯（© Siripong Kaewla-iad/Getty Images）
-
-![陶瓦屋顶下的梦](https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_800x480.jpg&rf=LaDigue_800x480.jpg "陶瓦屋顶下的梦")
-
-在今天的图片中，尼斯沐浴在温暖的阳光下：赤陶色屋顶、历史悠久的教堂和柔和色调的建筑外墙，拼成法国蔚蓝海岸的一幅斑斓图景。尼斯由古希腊人建立，长期与意大利王室萨伏依王朝有着渊源，并于1860年正式成为法国的一部分。如今，在这座位于法国南部的海滨城市，那段层层叠叠的历史依然随处可见：古老的建筑与蔚蓝的地中海海水、蔚蓝海岸阳光照耀的山丘交相辉映。
-
-1824年，英国游客在尼斯海滨开辟了一条小路，后来逐渐发展为享有盛誉的英国人步行大道（Promenade des Anglais）。
-
-[Bing搜索](https://cn.bing.com/search?q=%e6%b3%95%e5%9b%bd%e5%b0%bc%e6%96%af&form=hpcapt&filters=HpDate:"20261120_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 21")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261121_RedNice"&FORM=HPQUIZ "必应主页测验 2026 11月 21")
-[下载480](https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_800x480.jpg&rf=LaDigue_800x480.jpg "法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯")
-[下载720](https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_1280x720.jpg&rf=LaDigue_1280x720.jpg "法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯")
-[下载1080](https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯")
-[下载UHD](https://cn.bing.com/th?id=OHR.RedNice_ZH-CN3518429866_UHD.jpg&rf=LaDigue_UHD.jpg "法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区尼斯")
 
 ---
