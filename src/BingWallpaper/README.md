@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月07日：冬日的静谧雪境
+#### 喀纳斯冬日雪景，新疆，中国（© HuanPhoto/Shutterstock）
+
+![冬日的静谧雪境](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_800x480.jpg&rf=LaDigue_800x480.jpg "冬日的静谧雪境")
+
+在中国传统文化中，大雪意味着仲冬时节正式拉开序幕。随着气温逐渐下降，雪花纷纷飘落，大地也进入静谧的休养时节。中国各地延续着丰富的冬日习俗：北方人家忙着腌制肉食、储藏冬菜，为寒冬做好准备；人们也会围坐一桌，品尝温热滋补的时令美食，在团聚中感受冬日的温情。从迎接初雪到围炉共享家常滋味，这些传统习俗承载着中国人顺应时节、珍惜生活的朴素智慧。
+
+大雪是中国传统二十四节气中的第二十一个节气，通常在每年12月7日前后到来。此时天气愈发寒冷，许多地区降雪渐多，天地间逐渐铺展出银装素裹的冬日景象。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%a4%a7%e9%9b%aa%e8%8a%82%e6%b0%94&form=hpcapt&filters=HpDate:"20261206_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 7")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261207_DaxueY26"&FORM=HPQUIZ "必应主页测验 2026 12月 7")
+[下载480](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_800x480.jpg&rf=LaDigue_800x480.jpg "喀纳斯冬日雪景，新疆，中国")
+[下载720](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1280x720.jpg&rf=LaDigue_1280x720.jpg "喀纳斯冬日雪景，新疆，中国")
+[下载1080](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "喀纳斯冬日雪景，新疆，中国")
+[下载UHD](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&rf=LaDigue_UHD.jpg "喀纳斯冬日雪景，新疆，中国")
+
+---
 ### 12月06日：童话般的全景
 #### 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利（© ZoltanGabor/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1280x720.jpg&rf=LaDigue_1280x720.jpg "蕨类植物的卷曲嫩叶")
 [下载1080](https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "蕨类植物的卷曲嫩叶")
 [下载UHD](https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_UHD.jpg&rf=LaDigue_UHD.jpg "蕨类植物的卷曲嫩叶")
-
----
-### 11月22日：海浪间的庇护所
-#### 西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂（© Tramont_ana/Getty Images）
-
-![海浪间的庇护所](https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_800x480.jpg&rf=LaDigue_800x480.jpg "海浪间的庇护所")
-
-今天图片中的圣胡斯塔隐修院建于16世纪，坐落在西班牙坎塔布里亚自治区北部崎岖海岸的悬崖间，俯瞰坎塔布连海上翻涌的浪涛。这座小教堂部分嵌入岩石中，与圣胡斯塔与圣鲁菲娜的圣髑有关，后来成为一处朝圣地。它受到庇护的石墙，与四周汹涌的海浪和嶙峋的悬崖形成鲜明对比。
-
-坎塔布里亚自治区的圣胡斯塔隐修院依崖而建，朝南的门上方有一扇小方窗，为堂内引入光线。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%9c%a3%e8%83%a1%e6%96%af%e5%a1%94%e5%b0%8f%e6%95%99%e5%a0%82&form=hpcapt&filters=HpDate:"20261121_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 22")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261122_JustaHermitage"&FORM=HPQUIZ "必应主页测验 2026 11月 22")
-[下载480](https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_800x480.jpg&rf=LaDigue_800x480.jpg "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂")
-[下载720](https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_1280x720.jpg&rf=LaDigue_1280x720.jpg "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂")
-[下载1080](https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂")
-[下载UHD](https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg&rf=LaDigue_UHD.jpg "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂")
 
 ---
