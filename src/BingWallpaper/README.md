@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月08日：北极光之舞
+#### 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰（© Roberto Moiola/Getty Images）
+
+![北极光之舞](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_800x480.jpg&rf=LaDigue_800x480.jpg "北极光之舞")
+
+在北极圈以北，芬兰拉普兰漫长的冬夜为绚丽的北极光提供了一片漆黑的天幕。带电的太阳粒子撞击地球高层大气中的气体，便形成了这场夜空奇观。在这一地区，一年中大约有200个夜晚可以观赏到北极光。这里白雪覆盖的常青树林中，还生长着这个季节最为人熟悉的象征之一：圣诞树。在今天的图片中，莱维一棵覆满白雪的常青树上方，明亮的绿色光带掠过夜空，宛如雪景球中的冬日世界。
+
+在芬兰拉普兰，从统计数据来看，北极光活动在秋季和春季最活跃，尤其是在春分和秋分前后。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%9c%a3%e8%af%9e%e6%a0%91&form=hpcapt&filters=HpDate:"20261207_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 8")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261208_LaplandTree"&FORM=HPQUIZ "必应主页测验 2026 12月 8")
+[下载480](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_800x480.jpg&rf=LaDigue_800x480.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
+[下载720](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1280x720.jpg&rf=LaDigue_1280x720.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
+[下载1080](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_UHD.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
+
+---
 ### 12月07日：冬日的静谧雪境
 #### 喀纳斯冬日雪景，新疆，中国（© HuanPhoto/Shutterstock）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1280x720.jpg&rf=LaDigue_1280x720.jpg "红松鼠，凯恩戈姆斯国家公园，苏格兰高地")
 [下载1080](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "红松鼠，凯恩戈姆斯国家公园，苏格兰高地")
 [下载UHD](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg&rf=LaDigue_UHD.jpg "红松鼠，凯恩戈姆斯国家公园，苏格兰高地")
-
----
-### 11月23日：自然中的几何之美
-#### 蕨类植物的卷曲嫩叶（© Reza Saputra/Getty Images）
-
-![自然中的几何之美](https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_800x480.jpg&rf=LaDigue_800x480.jpg "自然中的几何之美")
-
-今天的图片展示了一片蕨类嫩叶的顶端逐渐卷曲的样子，呼应着自然界随处可见的几何图案。在数学中，斐波那契数列也遵循类似的递进规律：每个数都是前两个数之和，即0、1、1、2、3、5、8，依此类推。今天是斐波那契日；选定这一天，是因为日期11/23中的数字与这一数列相呼应，以此向它致敬。图中的蕨类嫩叶终将随着生长而舒展开来，而在植物世界的其他地方，这一数列还会不断出现在向日葵花盘、松果、多肉植物和菠萝的螺旋排列中。
-
-斐波那契数列因一道关于兔子繁殖的13世纪数学题而广为人知。
-
-[Bing搜索](https://cn.bing.com/search?q=%e6%96%90%e6%b3%a2%e9%82%a3%e5%a5%91%e6%97%a5&form=hpcapt&filters=HpDate:"20261122_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 23")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261123_FibonacciFern"&FORM=HPQUIZ "必应主页测验 2026 11月 23")
-[下载480](https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_800x480.jpg&rf=LaDigue_800x480.jpg "蕨类植物的卷曲嫩叶")
-[下载720](https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1280x720.jpg&rf=LaDigue_1280x720.jpg "蕨类植物的卷曲嫩叶")
-[下载1080](https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "蕨类植物的卷曲嫩叶")
-[下载UHD](https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_UHD.jpg&rf=LaDigue_UHD.jpg "蕨类植物的卷曲嫩叶")
 
 ---
