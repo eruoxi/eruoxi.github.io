@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月09日：历史的金色光芒
+#### 阿波罗神庙，锡德古城，安塔利亚，土耳其（© ozgurdonmaz/Getty Images）
+
+![历史的金色光芒](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_800x480.jpg&rf=LaDigue_800x480.jpg "历史的金色光芒")
+
+在土耳其安塔利亚的地中海沿岸，古老的阿波罗神庙已矗立近2000年。神庙曾是希腊—罗马时期锡德古城的一部分，如今留存的石柱与遗迹，依然令人想起塑造了这座港口城市的古代文明。这座罗马神庙建于公元150年左右，供奉音乐、和谐与光明之神阿波罗，至今仍是当地著名的历史景点之一。在今天的图片中，历经数个世纪的石头在金色灯光和暮色中的蓝色天空下熠熠生辉，让过去与现在在充满氛围感的画面中相遇。
+
+在锡德古城的阿波罗神庙附近，锡德古城博物馆设于一座古浴场内，陈列着在城中及周边地区发掘的雕塑。
+
+[Bing搜索](https://cn.bing.com/search?q=%e9%98%bf%e6%b3%a2%e7%bd%97%e7%a5%9e%e5%ba%99+%e5%ae%89%e5%a1%94%e5%88%a9%e4%ba%9a&form=hpcapt&filters=HpDate:"20261208_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 9")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261209_TempleApollo"&FORM=HPQUIZ "必应主页测验 2026 12月 9")
+[下载480](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_800x480.jpg&rf=LaDigue_800x480.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
+[下载720](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1280x720.jpg&rf=LaDigue_1280x720.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
+[下载1080](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
+[下载UHD](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&rf=LaDigue_UHD.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
+
+---
 ### 12月08日：北极光之舞
 #### 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰（© Roberto Moiola/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_1280x720.jpg&rf=LaDigue_1280x720.jpg "日落观景点，布莱斯峡谷国家公园，犹他州")
 [下载1080](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "日落观景点，布莱斯峡谷国家公园，犹他州")
 [下载UHD](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg&rf=LaDigue_UHD.jpg "日落观景点，布莱斯峡谷国家公园，犹他州")
-
----
-### 11月24日：秋日的保护色
-#### 红松鼠，凯恩戈姆斯国家公园，苏格兰高地（© Scotland: The Big Picture/Minden Pictures）
-
-![秋日的保护色](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_800x480.jpg&rf=LaDigue_800x480.jpg "秋日的保护色")
-
-红松鼠是英国唯一的本土松鼠物种，在苏格兰的凯恩戈姆斯国家公园繁衍生息。这座公园是它们的重要庇护地：古老的喀里多尼亚欧洲赤松林和较新形成的针叶林，为松鼠提供了充足的栖息空间和食物，让它们一年四季都能觅食欧洲赤松的种子、坚果和其他美味。今天的照片中，一只红松鼠栖身于橙黄相间的秋叶间，仿佛与苏格兰高地的景色融为一体，正盘算着下一步要去哪里。
-
-英国约八成的现存红松鼠生活在苏格兰；它们用树枝交织成巢，内部铺上树叶。这种巢称为“松鼠巢”（drey）。
-
-[Bing搜索](https://cn.bing.com/search?q=%e6%ac%a7%e4%ba%9a%e7%ba%a2%e6%9d%be%e9%bc%a0&form=hpcapt&filters=HpDate:"20261123_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 24")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261124_CairngormsSquirrel"&FORM=HPQUIZ "必应主页测验 2026 11月 24")
-[下载480](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_800x480.jpg&rf=LaDigue_800x480.jpg "红松鼠，凯恩戈姆斯国家公园，苏格兰高地")
-[下载720](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1280x720.jpg&rf=LaDigue_1280x720.jpg "红松鼠，凯恩戈姆斯国家公园，苏格兰高地")
-[下载1080](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "红松鼠，凯恩戈姆斯国家公园，苏格兰高地")
-[下载UHD](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg&rf=LaDigue_UHD.jpg "红松鼠，凯恩戈姆斯国家公园，苏格兰高地")
 
 ---
