@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月10日：荒野的呼吸
+#### 黎明时分的黇鹿，柴郡，英格兰（© Ben Hall/Nature Picture Library）
+
+![荒野的呼吸](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_800x480.jpg&rf=LaDigue_800x480.jpg "荒野的呼吸")
+
+在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。
+
+黇鹿并非英国原生物种：罗马人将它们引入英国，诺曼征服之前它们又被重新引入。
+
+[Bing搜索](https://cn.bing.com/search?q=%e9%bb%87%e9%b9%bf&form=hpcapt&filters=HpDate:"20261209_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 10")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261210_CheshireDeer"&FORM=HPQUIZ "必应主页测验 2026 12月 10")
+[下载480](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_800x480.jpg&rf=LaDigue_800x480.jpg "黎明时分的黇鹿，柴郡，英格兰")
+[下载720](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1280x720.jpg&rf=LaDigue_1280x720.jpg "黎明时分的黇鹿，柴郡，英格兰")
+[下载1080](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "黎明时分的黇鹿，柴郡，英格兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_UHD.jpg "黎明时分的黇鹿，柴郡，英格兰")
+
+---
 ### 12月09日：历史的金色光芒
 #### 阿波罗神庙，锡德古城，安塔利亚，土耳其（© ozgurdonmaz/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_1280x720.jpg&rf=LaDigue_1280x720.jpg "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国")
 [下载1080](https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国")
 [下载UHD](https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_UHD.jpg&rf=LaDigue_UHD.jpg "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国")
-
----
-### 11月25日：美国西南部的一场雪
-#### 日落观景点，布莱斯峡谷国家公园，犹他州（© Colin D. Young/Alamy）
-
-![美国西南部的一场雪](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_800x480.jpg&rf=LaDigue_800x480.jpg "美国西南部的一场雪")
-
-白雪让布莱斯峡谷国家公园焕然一新：大地披上银装，鲜艳的橙红色石林在雪地上拔地而起。从公园最著名的观景点之一——日落观景点望去，这些奇特的岩石造型属于克拉伦组。构成它们的石灰岩约在5000万年前沉积，后来又经风化和侵蚀塑造成形。由于公园大部分地区海拔超过8000英尺，早在10月就可能降雪。今天的照片中，积雪覆着峡谷的山脊和石柱，薄雾从崖壁间飘过，呈现出美国西南部标志性的冬日景象。
-
-在布莱斯峡谷，一年中有超过170个夜晚的气温会跨越冰点。渗入岩缝的水结冰膨胀，帮助将岩石逐渐塑造成石林柱。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%b8%83%e8%8e%b1%e6%96%af%e5%b3%a1%e8%b0%b7%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&filters=HpDate:"20261124_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 25")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261125_SunsetPoint"&FORM=HPQUIZ "必应主页测验 2026 11月 25")
-[下载480](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_800x480.jpg&rf=LaDigue_800x480.jpg "日落观景点，布莱斯峡谷国家公园，犹他州")
-[下载720](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_1280x720.jpg&rf=LaDigue_1280x720.jpg "日落观景点，布莱斯峡谷国家公园，犹他州")
-[下载1080](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "日落观景点，布莱斯峡谷国家公园，犹他州")
-[下载UHD](https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg&rf=LaDigue_UHD.jpg "日落观景点，布莱斯峡谷国家公园，犹他州")
 
 ---
