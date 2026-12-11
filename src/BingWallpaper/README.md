@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月11日：礼赞大自然的巨人
+#### 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度（© anand purohit/Getty Images）
+
+![礼赞大自然的巨人](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_800x480.jpg&rf=LaDigue_800x480.jpg "礼赞大自然的巨人")
+
+欢迎来到喜马拉雅山脉。这里不仅坐落着世界上一些最高的山峰，还生活着逾5000万人。这条山脉绵延约1500英里，横跨五个国家；从山麓的热带气候区，到珠穆朗玛峰和乔戈里峰（K2）严酷而冰封的峰顶，气温变化极大。这片壮观的山脉也是多条大河与数千条冰川的源头。然而，随着气候变化，冰川不断消融，冰川湖也越来越不稳定，给山区居民带来了新的危险。
+
+联合国自2003年以来每年于12月11日纪念国际山岳日，以唤起人们对山区社区和生态系统的关注。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%9b%bd%e9%99%85%e5%b1%b1%e5%b2%b3%e6%97%a5&form=hpcapt&filters=HpDate:"20261210_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 11")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261211_ChoptaTrek"&FORM=HPQUIZ "必应主页测验 2026 12月 11")
+[下载480](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_800x480.jpg&rf=LaDigue_800x480.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
+[下载720](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1280x720.jpg&rf=LaDigue_1280x720.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
+[下载1080](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
+[下载UHD](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&rf=LaDigue_UHD.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
+
+---
 ### 12月10日：荒野的呼吸
 #### 黎明时分的黇鹿，柴郡，英格兰（© Ben Hall/Nature Picture Library）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_1280x720.jpg&rf=LaDigue_1280x720.jpg "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国")
 [下载1080](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国")
 [下载UHD](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg&rf=LaDigue_UHD.jpg "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国")
-
----
-### 11月26日：彩虹落下的地方
-#### 怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国（© Peter Unger/Getty Images）
-
-![彩虹落下的地方](https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_800x480.jpg&rf=LaDigue_800x480.jpg "彩虹落下的地方")
-
-在夏威夷大岛的希洛，水流、阳光与葱郁绿意交汇于彩虹瀑布。威陆库河的河水从80英尺高的熔岩岩壁上奔流而下，落入下方的水潭时激起水雾。晴朗的早晨，阳光照进水雾，便可能映出为瀑布赋名的绚丽彩虹。这座壮观的瀑布在夏威夷语中称为瓦伊阿努埃努埃（Waiānuenue），意为“彩虹之水”；它四周环绕着热带植被，在夏威夷传说中也占有特殊地位。
-
-根据夏威夷传说，彩虹瀑布下方的洞穴曾是希娜的居所；她是半神毛伊的母亲。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%a4%8f%e5%a8%81%e5%a4%b7%e5%b7%9e%e6%80%80%e5%8d%a2%e5%ba%93%e6%b2%b3%e7%9a%84%e5%bd%a9%e8%99%b9%e7%80%91%e5%b8%83&form=hpcapt&filters=HpDate:"20261125_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 26")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261126_RFHilo"&FORM=HPQUIZ "必应主页测验 2026 11月 26")
-[下载480](https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_800x480.jpg&rf=LaDigue_800x480.jpg "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国")
-[下载720](https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_1280x720.jpg&rf=LaDigue_1280x720.jpg "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国")
-[下载1080](https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国")
-[下载UHD](https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_UHD.jpg&rf=LaDigue_UHD.jpg "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国")
 
 ---
