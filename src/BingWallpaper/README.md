@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月12日：礼赞节日宠儿
+#### 一品红植株（© egiadone/Getty Images）
+
+![礼赞节日宠儿](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_800x480.jpg&rf=LaDigue_800x480.jpg "礼赞节日宠儿")
+
+乍看之下，我们仿佛正凝视着一朵硕大红花的花心，但这株喜气洋洋的盆栽植物并非看上去那样。一品红的红色“花瓣”其实是一种特殊的叶片，叫作苞片，它们环绕着中央细小的花朵。
+
+阿兹特克人曾用一品红制作红色染料，也将其用作退烧药。
+
+[Bing搜索](https://cn.bing.com/search?q=%e4%b8%80%e5%93%81%e7%ba%a2%e6%a4%8d%e6%a0%aa&form=hpcapt&filters=HpDate:"20261211_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 12")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261212_PoinsettiaSparkle"&FORM=HPQUIZ "必应主页测验 2026 12月 12")
+[下载480](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_800x480.jpg&rf=LaDigue_800x480.jpg "一品红植株")
+[下载720](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1280x720.jpg&rf=LaDigue_1280x720.jpg "一品红植株")
+[下载1080](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "一品红植株")
+[下载UHD](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&rf=LaDigue_UHD.jpg "一品红植株")
+
+---
 ### 12月11日：礼赞大自然的巨人
 #### 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度（© anand purohit/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1280x720.jpg&rf=LaDigue_1280x720.jpg "捷克布拉格老城区与伏尔塔瓦河")
 [下载1080](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "捷克布拉格老城区与伏尔塔瓦河")
 [下载UHD](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&rf=LaDigue_UHD.jpg "捷克布拉格老城区与伏尔塔瓦河")
-
----
-### 11月27日：灰金交织的峡谷
-#### 夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国（© Jeff Foott/Minden）
-
-![灰金交织的峡谷](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_800x480.jpg&rf=LaDigue_800x480.jpg "灰金交织的峡谷")
-
-脸峡谷隐于古老的砂岩地貌之中，是美国犹他州南部鲍威尔湖沿岸96座峡谷之一。许多峡谷远离公路，若非1963年修建格伦峡谷大坝形成的湖水淹入，此前很难抵达。湖水沿溪流和峡谷向上游延伸约186英里（约300公里），你可以乘船、划皮划艇或驾驶摩托艇探索。
-
-鲍威尔湖附近的彩虹桥是当地美洲原住民的圣地；这座天然石桥高约290英尺。
-
-[Bing搜索](https://cn.bing.com/search?q=%e9%b2%8d%e5%a8%81%e5%b0%94%e6%b9%96&form=hpcapt&filters=HpDate:"20261126_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 27")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261127_FaceCanyon"&FORM=HPQUIZ "必应主页测验 2026 11月 27")
-[下载480](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_800x480.jpg&rf=LaDigue_800x480.jpg "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国")
-[下载720](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_1280x720.jpg&rf=LaDigue_1280x720.jpg "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国")
-[下载1080](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国")
-[下载UHD](https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg&rf=LaDigue_UHD.jpg "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国")
 
 ---
