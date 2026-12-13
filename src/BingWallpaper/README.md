@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月13日：身形虽小，强健坚韧
+#### 夕阳下的冰岛马（© Jude Limage/Getty Images）
+
+![身形虽小，强健坚韧](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_800x480.jpg&rf=LaDigue_800x480.jpg "身形虽小，强健坚韧")
+
+冬天来临，这些冰岛马凭借短小却有力的步伐从容应对寒意。厚实的被毛和紧凑的体型，让它们在故乡经受住了数百年的强风与暴风雪。它们步履稳健，能穿越险峻地形：既能涉过冰川河流，也能驮着骑手走过冰岛的熔岩原和高地山谷。
+
+公元982年，冰岛禁止进口其他品种的马。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%86%b0%e5%b2%9b%e9%a9%ac&form=hpcapt&filters=HpDate:"20261212_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 13")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261213_FourGait"&FORM=HPQUIZ "必应主页测验 2026 12月 13")
+[下载480](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_800x480.jpg&rf=LaDigue_800x480.jpg "夕阳下的冰岛马")
+[下载720](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1280x720.jpg&rf=LaDigue_1280x720.jpg "夕阳下的冰岛马")
+[下载1080](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "夕阳下的冰岛马")
+[下载UHD](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg "夕阳下的冰岛马")
+
+---
 ### 12月12日：礼赞节日宠儿
 #### 一品红植株（© egiadone/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1280x720.jpg&rf=LaDigue_1280x720.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
 [下载1080](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
 [下载UHD](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&rf=LaDigue_UHD.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
-
----
-### 11月28日：跨越时光的桥梁
-#### 捷克布拉格老城区与伏尔塔瓦河（© Lara_Uhryn/Getty Images）
-
-![跨越时光的桥梁](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_800x480.jpg&rf=LaDigue_800x480.jpg "跨越时光的桥梁")
-
-从莱特纳公园望去，秋色中的布拉格沿捷克伏尔塔瓦河两岸铺展。照片中，河水穿过历史悠久的老城区和小城区，从前景的马内斯桥下流过。如今，伏尔塔瓦河上横跨着许多美丽的桥梁，但数百年间只有一座查理大桥，即照片中从下往上数第二座桥。1357年，查理四世在位期间，这座桥奠下第一块基石；直到1841年，它都是步行过河的唯一通道。如今，石拱、哥特式桥塔和桥上的雕像吸引大批游客，想拍到好照片，最好黎明时就来。也可以继续走到下一座军团桥，那里人少一些，还能欣赏布拉格国家剧院、布拉格城堡和热闹的查理大桥。
-
-布拉格的查理大桥原称石桥或布拉格桥；自1870年起沿用如今的名称。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%b8%83%e6%8b%89%e6%a0%bc%e7%9a%84%e6%a1%a5%e6%a2%81&form=hpcapt&filters=HpDate:"20261127_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 28")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261128_VltavaPrague"&FORM=HPQUIZ "必应主页测验 2026 11月 28")
-[下载480](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_800x480.jpg&rf=LaDigue_800x480.jpg "捷克布拉格老城区与伏尔塔瓦河")
-[下载720](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1280x720.jpg&rf=LaDigue_1280x720.jpg "捷克布拉格老城区与伏尔塔瓦河")
-[下载1080](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "捷克布拉格老城区与伏尔塔瓦河")
-[下载UHD](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&rf=LaDigue_UHD.jpg "捷克布拉格老城区与伏尔塔瓦河")
 
 ---
