@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月14日：观鸟爱好者，集合！
+#### 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国（© Marie Read/Minden Pictures）
+
+![观鸟爱好者，集合！](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_800x480.jpg&rf=LaDigue_800x480.jpg "观鸟爱好者，集合！")
+
+一只白腰朱顶雀落在桤木枝上寻找食物，为这幅冬日景象增添了一抹亮色。在北方食物匮乏的某些年份，这些体型小巧的冬季雀鸟会大群飞抵加拿大各地和美国北部。人们有时能在自家后院的喂鸟器旁看到它们；它们也是眼光敏锐的观鸟爱好者在今天开始的奥杜邦圣诞节鸟类统计中追踪的数百种鸟类之一。这项活动汇集了数千名志愿者，他们在12月14日至1月5日之间，选定所在地区指定的一天，记录自己看到或听到的每一种鸟。从美洲隼到斑尾鵟，数百种鸟类都会被纳入统计，帮助人们追踪鸟类种群数量和迁徙模式。
+
+白腰朱顶雀在北极地区筑巢；在种群数量激增或食物短缺引发的鸟类大量迁入年份，它们会成群抵达加拿大和美国北部。
+
+[Bing搜索](https://cn.bing.com/search?q=%e6%9c%b1%e9%a1%b6%e9%9b%80&form=hpcapt&filters=HpDate:"20261213_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 14")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261214_CarduelisFlammea"&FORM=HPQUIZ "必应主页测验 2026 12月 14")
+[下载480](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_800x480.jpg&rf=LaDigue_800x480.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
+[下载720](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1280x720.jpg&rf=LaDigue_1280x720.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
+[下载1080](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
+[下载UHD](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
+
+---
 ### 12月13日：身形虽小，强健坚韧
 #### 夕阳下的冰岛马（© Jude Limage/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1280x720.jpg&rf=LaDigue_1280x720.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
 [下载1080](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
 [下载UHD](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&rf=LaDigue_UHD.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
-
----
-### 11月29日：掠过海面
-#### 俯瞰挪威特罗姆瑟的索马若伊大桥（© Roberto Moiola/Sysaworld/Getty Images）
-
-![掠过海面](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_800x480.jpg&rf=LaDigue_800x480.jpg "掠过海面")
-
-索马若伊大桥在路灯照耀下横跨狭窄的挪威海海峡，是通往同名渔岛的唯一公路。远远望去，白沙滩和碧绿海水或许会让你以为身处热带。但索马若伊岛位于北极圈以北，桥下流淌的是冰冷的海水。
-
-极光的淡绿色光芒来自受激的氧原子；氧原子发出的红光通常出现在大气层更高处。
-
-[Bing搜索](https://cn.bing.com/search?q=%e7%b4%a2%e9%a9%ac%e8%8b%a5%e4%bc%8a%e5%b2%9b+%e6%8c%aa%e5%a8%81&form=hpcapt&filters=HpDate:"20261128_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 29")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261129_SommaroyBridge"&FORM=HPQUIZ "必应主页测验 2026 11月 29")
-[下载480](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_800x480.jpg&rf=LaDigue_800x480.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
-[下载720](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1280x720.jpg&rf=LaDigue_1280x720.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
-[下载1080](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
-[下载UHD](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&rf=LaDigue_UHD.jpg "俯瞰挪威特罗姆瑟的索马若伊大桥")
 
 ---
