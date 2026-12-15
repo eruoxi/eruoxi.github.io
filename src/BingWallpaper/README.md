@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月15日：黑森林中的璀璨灯火
+#### 圣诞集市，拉芬纳峡谷，黑森林，德国（© Arnulf Hettrich/Getty Images）
+
+![黑森林中的璀璨灯火](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_800x480.jpg&rf=LaDigue_800x480.jpg "黑森林中的璀璨灯火")
+
+其他圣诞集市多设在商店和教堂环绕的城镇广场，而今天图片中的集市则坐落在德国西南部巴登-符腾堡州拉芬纳峡谷陡峭而林木葱郁的山坡间。这个小集市依偎在黑森林腹地一座高耸的铁路高架桥拱券下，商贩在此售卖木制玩具、布谷鸟钟和其他当地手工艺品。美食爱好者可以循着香气来到摆满黑森林特色美食的摊位，品尝暖心美食，再喝上一杯热红酒、热巧克力或苹果酒。夜幕降临后，拉芬纳桥的拱券亮起不同颜色的灯光，为这片节日景象增添光彩；火车尚未隆隆驶过头顶，汽笛声便已沿峡谷回荡，宣告它的到来。
+
+德国黑森林的拉文纳峡谷圣诞集市旁，是一座高40米、属于地狱谷铁路的铁路高架桥。
+
+[Bing搜索](https://cn.bing.com/search?q=%e6%8b%89%e8%8a%ac%e7%ba%b3%e5%b3%a1%e8%b0%b7%e5%9c%a3%e8%af%9e%e9%9b%86%e5%b8%82&form=hpcapt&filters=HpDate:"20261214_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 15")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261215_BlackForest"&FORM=HPQUIZ "必应主页测验 2026 12月 15")
+[下载480](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_800x480.jpg&rf=LaDigue_800x480.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
+[下载720](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1280x720.jpg&rf=LaDigue_1280x720.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
+[下载1080](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
+[下载UHD](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&rf=LaDigue_UHD.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
+
+---
 ### 12月14日：观鸟爱好者，集合！
 #### 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国（© Marie Read/Minden Pictures）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1280x720.jpg&rf=LaDigue_1280x720.jpg "帝企鹅，毛德皇后地，南极洲")
 [下载1080](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "帝企鹅，毛德皇后地，南极洲")
 [下载UHD](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&rf=LaDigue_UHD.jpg "帝企鹅，毛德皇后地，南极洲")
-
----
-### 11月30日：滑移中的斯凯岛
-#### 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰（© Matt Anderson Photography/Getty Images）
-
-![滑移中的斯凯岛](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_800x480.jpg&rf=LaDigue_800x480.jpg "滑移中的斯凯岛")
-
-圣安德鲁日快乐！值此苏格兰节日，我们来欣赏斯凯岛上一片宛如异世的景观，它由古老的山体滑坡塑造。数百万年前，厚重的熔岩层覆盖在较软的黏土和岩石之上，随后逐渐向海边滑移，在斯凯岛最北端的特罗特尼什半岛留下陡坡、隐秘的高地和嶙峋的岩石。
-
-相传圣鲁尔将圣安德鲁的圣物从希腊带到苏格兰，并在如今圣安德鲁斯镇附近遭遇海难。
-
-[Bing搜索](https://cn.bing.com/search?q=%e8%8b%8f%e6%a0%bc%e5%85%b0%e6%96%af%e5%87%af%e5%b2%9b%e7%89%b9%e7%bd%97%e7%89%b9%e5%b0%bc%e4%bb%80%e5%8d%8a%e5%b2%9b&form=hpcapt&filters=HpDate:"20261129_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 11月 30")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261130_QuiraingSkye"&FORM=HPQUIZ "必应主页测验 2026 11月 30")
-[下载480](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_800x480.jpg&rf=LaDigue_800x480.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
-[下载720](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1280x720.jpg&rf=LaDigue_1280x720.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
-[下载1080](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
-[下载UHD](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&rf=LaDigue_UHD.jpg "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰")
 
 ---
