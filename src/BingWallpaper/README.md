@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月17日：沿途皆是风景
+#### 第一只见川桥梁，福岛县，日本（© iStock/Getty Images Plus）
+
+![沿途皆是风景](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_800x480.jpg&rf=LaDigue_800x480.jpg "沿途皆是风景")
+
+欢迎来到日本降雪最多的地区之一。在这里，这列小火车载着乘客穿越84英里崎岖的山地风光。只见线穿过福岛县一些最偏远的乡村地区，随后进入毗邻的新潟；两地都位于日本最大的岛屿本州岛上。
+
+2011年7月的暴雨导致只见线部分路段停运；2022年10月1日，该线恢复全线运行。
+
+[Bing搜索](https://cn.bing.com/search?q=%e6%97%a5%e6%9c%ac%e5%8f%aa%e8%a7%81%e7%ba%bf&form=hpcapt&filters=HpDate:"20261216_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 17")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261217_TadamiLineTrain"&FORM=HPQUIZ "必应主页测验 2026 12月 17")
+[下载480](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_800x480.jpg&rf=LaDigue_800x480.jpg "第一只见川桥梁，福岛县，日本")
+[下载720](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1280x720.jpg&rf=LaDigue_1280x720.jpg "第一只见川桥梁，福岛县，日本")
+[下载1080](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "第一只见川桥梁，福岛县，日本")
+[下载UHD](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&rf=LaDigue_UHD.jpg "第一只见川桥梁，福岛县，日本")
+
+---
 ### 12月16日：白雪与山辉
 #### 日出时的云杉林与群山，波克卢卡，斯洛文尼亚（© 24K-Production/Alamy）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1280x720.jpg&rf=LaDigue_1280x720.jpg "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度")
 [下载1080](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度")
 [下载UHD](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&rf=LaDigue_UHD.jpg "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度")
-
----
-### 12月02日：瓦莱塔的黎明
-#### 瓦莱塔历史名城，马耳他（© RudyBalasko/Getty Images）
-
-![瓦莱塔的黎明](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_800x480.jpg&rf=LaDigue_800x480.jpg "瓦莱塔的黎明")
-
-堡垒之城瓦莱塔高踞马耳他海岸，四周雄伟的城墙从地中海边拔地而起。
-
-尽管瓦莱塔地处多丘陵的半岛，16世纪的军事工程师仍为这座城市规划了整齐的网格状街道。
-
-[Bing搜索](https://cn.bing.com/search?q=%e7%93%a6%e8%8e%b1%e5%a1%94+%e9%a9%ac%e8%80%b3%e4%bb%96&form=hpcapt&filters=HpDate:"20261201_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 2")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261202_ValettaSunrise"&FORM=HPQUIZ "必应主页测验 2026 12月 2")
-[下载480](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_800x480.jpg&rf=LaDigue_800x480.jpg "瓦莱塔历史名城，马耳他")
-[下载720](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1280x720.jpg&rf=LaDigue_1280x720.jpg "瓦莱塔历史名城，马耳他")
-[下载1080](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "瓦莱塔历史名城，马耳他")
-[下载UHD](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&rf=LaDigue_UHD.jpg "瓦莱塔历史名城，马耳他")
 
 ---
