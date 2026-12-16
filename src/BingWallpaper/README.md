@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月16日：白雪与山辉
+#### 日出时的云杉林与群山，波克卢卡，斯洛文尼亚（© 24K-Production/Alamy）
+
+![白雪与山辉](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_800x480.jpg&rf=LaDigue_800x480.jpg "白雪与山辉")
+
+在阿尔卑斯山脉的东南端，特里格拉夫山海拔高达9396英尺，是斯洛文尼亚的最高峰。在这个将徒步和登山视为自身传统组成部分的国家，登上这座国家象征性的山峰是一项成人礼般的历练。图片中的特里格拉夫山地高耸于波克卢卡广袤的云杉林之上；波克卢卡是一片横跨朱利安阿尔卑斯山脉这一地区的高原。斯洛文尼亚超过一半的国土被森林覆盖。
+
+在波克柳卡高原，戈雷列克泥炭沼泽步道长约1公里，设有五处信息点，并在湿地段铺设木质栈道。
+
+[Bing搜索](https://cn.bing.com/search?q=%e6%b3%a2%e5%85%8b%e5%8d%a2%e5%8d%a1&form=hpcapt&filters=HpDate:"20261215_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 16")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261216_Pokljuka"&FORM=HPQUIZ "必应主页测验 2026 12月 16")
+[下载480](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_800x480.jpg&rf=LaDigue_800x480.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
+[下载720](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1280x720.jpg&rf=LaDigue_1280x720.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
+[下载1080](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
+[下载UHD](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
+
+---
 ### 12月15日：黑森林中的璀璨灯火
 #### 圣诞集市，拉芬纳峡谷，黑森林，德国（© Arnulf Hettrich/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1280x720.jpg&rf=LaDigue_1280x720.jpg "瓦莱塔历史名城，马耳他")
 [下载1080](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "瓦莱塔历史名城，马耳他")
 [下载UHD](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&rf=LaDigue_UHD.jpg "瓦莱塔历史名城，马耳他")
-
----
-### 12月01日：帝企鹅的家园
-#### 帝企鹅，毛德皇后地，南极洲（© Stefan Christmann/Nature Picture Library）
-
-![帝企鹅的家园](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_800x480.jpg&rf=LaDigue_800x480.jpg "帝企鹅的家园")
-
-还有谁比这群帝企鹅更适合向我们送上南极洲日的祝福？它们是这片冰封大陆最具代表性的物种之一。人类在这里的活动仅限于科考站和考察任务，而帝企鹅早已学会适应南极洲严酷的气候。浓密的羽毛和厚厚的脂肪层帮它们御寒。这群善于合作的伙伴还懂得分享温暖：它们挤成一团，不断轮换位置，让每只企鹅都有机会待在最暖和的中央。
-
-雄性帝企鹅将唯一的一枚蛋放在脚上孵化65至75天，期间禁食，直到雏鸟破壳。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%8d%97%e6%9e%81%e6%b4%b2%e6%97%a5&form=hpcapt&filters=HpDate:"20261130_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 1")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261201_EmperorAntarctica"&FORM=HPQUIZ "必应主页测验 2026 12月 1")
-[下载480](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_800x480.jpg&rf=LaDigue_800x480.jpg "帝企鹅，毛德皇后地，南极洲")
-[下载720](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1280x720.jpg&rf=LaDigue_1280x720.jpg "帝企鹅，毛德皇后地，南极洲")
-[下载1080](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "帝企鹅，毛德皇后地，南极洲")
-[下载UHD](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&rf=LaDigue_UHD.jpg "帝企鹅，毛德皇后地，南极洲")
 
 ---
