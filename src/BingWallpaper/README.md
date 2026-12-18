@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月19日：黑白相映的冬天
+#### 两只正在爬树的大熊猫，四川省，中国（© Juan Carlos Munoz/Minden）
+
+![黑白相映的冬天](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_800x480.jpg&rf=LaDigue_800x480.jpg "黑白相映的冬天")
+
+今天图片中的两只大熊猫置身冬日雪景，四周雪花纷飞，黑白分明的皮毛格外醒目。多年来，大熊猫在熊类演化谱系中的位置一直令科学家困惑。它们的面部斑纹、行为和其他特征与浣熊有相似之处，曾使人们质疑大熊猫是否与浣熊亲缘关系更近；但遗传学研究证实，大熊猫是真正的熊，与北极熊、棕熊和黑熊同属熊科。与某些熊类亲戚不同，大熊猫不冬眠，全年保持活动。这些标志性的熊类原生于中国中部的山地森林，也擅长攀爬，能够凭借强健的四肢和锋利的爪子在树上行动。
+
+大熊猫增大的腕骨像可对握的拇指一样发挥作用，帮助它抓握每天食用的竹子。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%a4%a7%e7%86%8a%e7%8c%ab&form=hpcapt&filters=HpDate:"20261218_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 19")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261219_Ailuropoda"&FORM=HPQUIZ "必应主页测验 2026 12月 19")
+[下载480](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_800x480.jpg&rf=LaDigue_800x480.jpg "两只正在爬树的大熊猫，四川省，中国")
+[下载720](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1280x720.jpg&rf=LaDigue_1280x720.jpg "两只正在爬树的大熊猫，四川省，中国")
+[下载1080](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "两只正在爬树的大熊猫，四川省，中国")
+[下载UHD](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg "两只正在爬树的大熊猫，四川省，中国")
+
+---
 ### 12月18日：灵感闪耀的光芒
 #### 韦内雷港，拉斯佩齐亚，意大利（© Sean Pavone/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1280x720.jpg&rf=LaDigue_1280x720.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
 [下载1080](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
 [下载UHD](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&rf=LaDigue_UHD.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
-
----
-### 12月04日：让野外的斑点身影长存
-#### 雌猎豹与幼崽，桑布鲁地区，肯尼亚（© Andy Rouse/Nature Picture Library）
-
-![让野外的斑点身影长存](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_800x480.jpg&rf=LaDigue_800x480.jpg "让野外的斑点身影长存")
-
-猎豹是世界上跑得最快的陆地动物，身体构造天生适合疾驰。它们身形修长，爪子可部分伸缩，长腿和长尾有助于保持平衡、抓牢地面并急速转弯。它们只需短短几秒就能从静止加速到每小时60英里（约97公里），比许多跑车还快。猎豹不会吼叫，而是通过啁啾声、呼噜声、低吼和尖叫交流；这些声音在数英里外也能听到。猎豹如此非凡，却也是世界上最濒危的大型猫科动物之一。
-
-全速奔跑时，猎豹每一步可跨越6至7米，步幅远超其身长，因而能以大跨步迅速前进。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%9b%bd%e9%99%85%e7%8c%8e%e8%b1%b9%e6%97%a5&form=hpcapt&filters=HpDate:"20261203_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 4")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261204_CheetahLove"&FORM=HPQUIZ "必应主页测验 2026 12月 4")
-[下载480](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_800x480.jpg&rf=LaDigue_800x480.jpg "雌猎豹与幼崽，桑布鲁地区，肯尼亚")
-[下载720](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1280x720.jpg&rf=LaDigue_1280x720.jpg "雌猎豹与幼崽，桑布鲁地区，肯尼亚")
-[下载1080](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "雌猎豹与幼崽，桑布鲁地区，肯尼亚")
-[下载UHD](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&rf=LaDigue_UHD.jpg "雌猎豹与幼崽，桑布鲁地区，肯尼亚")
 
 ---
