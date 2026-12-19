@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月20日：温暖极夜
+#### 哈姆诺伊上空的北极光，挪威（© Piotr Krzeslak/Shutterstock）
+
+![温暖极夜](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_800x480.jpg&rf=LaDigue_800x480.jpg "温暖极夜")
+
+绿色光带在挪威罗弗敦群岛上空舞动，照亮了白雪覆盖的群峰与深色海水之间的渔村哈姆诺伊（Hamnøy）。在今天的图片中，传统渔民小屋点亮了海岸线，映照出当地数百年来由渔业传统塑造的生活方式。冬至前后，群岛会迎来极夜，太阳连续数周停留在地平线以下。虽然夜空中可能出现北极光，但柔和的暮光也会持续数小时，为大地染上蓝色、粉色、橙色和紫色。在陡峭的山峦与绚丽的极光之下，这座渔村体现了罗弗敦群岛居民与大海之间绵延至今的深厚联系。
+
+极光的绿色光芒来自地球高层大气中的氧；来自太空的带电粒子使氧受激发光。
+
+[Bing搜索](https://cn.bing.com/search?q=%e6%8c%aa%e5%a8%81%e5%93%88%e5%a7%86%e8%af%ba%e4%bc%8a&form=hpcapt&filters=HpDate:"20261219_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 20")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261220_Hamnoy"&FORM=HPQUIZ "必应主页测验 2026 12月 20")
+[下载480](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_800x480.jpg&rf=LaDigue_800x480.jpg "哈姆诺伊上空的北极光，挪威")
+[下载720](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1280x720.jpg&rf=LaDigue_1280x720.jpg "哈姆诺伊上空的北极光，挪威")
+[下载1080](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "哈姆诺伊上空的北极光，挪威")
+[下载UHD](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&rf=LaDigue_UHD.jpg "哈姆诺伊上空的北极光，挪威")
+
+---
 ### 12月19日：黑白相映的冬天
 #### 两只正在爬树的大熊猫，四川省，中国（© Juan Carlos Munoz/Minden）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1280x720.jpg&rf=LaDigue_1280x720.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
 [下载1080](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
 [下载UHD](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&rf=LaDigue_UHD.jpg "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利")
-
----
-### 12月05日：水岸边的生命
-#### 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国（© Diana Robinson Photography/Getty Images）
-
-![水岸边的生命](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_800x480.jpg&rf=LaDigue_800x480.jpg "水岸边的生命")
-
-在鲍曼海滩，一条宁静的运河蜿蜒穿过葱郁的海岸景观。红树林植物沿水边繁茂生长，稳固海岸线并过滤水质。它们盘根错节的根系为鱼类、短吻鳄和偶尔到访的海牛营造了宝贵的栖息地，同时保护海岸免受侵蚀、海浪和风暴潮的冲击。头顶的枝杈则成为鱼鹰、鹭类和白鹭类等鸟儿的栖息之所。今天的照片中，平静的运河映出天空中交织的粉色、紫色和蓝色，呈现出佛罗里达州海岸宁静而绚丽的景致。
-
-红树通过根部过滤盐分，而黑红树和白红树则通过叶片上的盐腺排盐，以适应潮汐带来的海水。
-
-[Bing搜索](https://cn.bing.com/search?q=%e9%b2%8d%e6%9b%bc%e6%b5%b7%e6%bb%a9%e7%ba%a2%e6%a0%91%e6%9e%97%e8%bf%90%e6%b2%b3+%e8%90%a8%e5%b0%bc%e8%b4%9d%e5%b0%94%e5%b2%9b+%e4%bd%9b%e7%bd%97%e9%87%8c%e8%be%be%e5%b7%9e&form=hpcapt&filters=HpDate:"20261204_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 5")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261205_SanibelMangroves"&FORM=HPQUIZ "必应主页测验 2026 12月 5")
-[下载480](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_800x480.jpg&rf=LaDigue_800x480.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
-[下载720](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1280x720.jpg&rf=LaDigue_1280x720.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
-[下载1080](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
-[下载UHD](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&rf=LaDigue_UHD.jpg "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国")
 
 ---
