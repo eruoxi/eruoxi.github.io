@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月22日：最长之夜的金色光芒
+#### 七孔桥，昆明湖，颐和园，北京，中国（© bingdian/Getty Images）
+
+![最长之夜的金色光芒](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_800x480.jpg&rf=LaDigue_800x480.jpg "最长之夜的金色光芒")
+
+北京颐和园的十七孔桥建于清朝的1750年，连接热门旅游景点南湖岛与昆明湖东岸，桥上有17个由灰绿色花岗岩雕砌而成的桥孔。这座长150米的桥上，数百根汉白玉栏柱饰有石狮。有些石狮仿佛正在巡逻，另一些似乎在玩捉迷藏，但它们都是为驱邪而建造的守护象征。十七孔桥以冬季日落时的“金光穿洞”景象闻名，这一景象在11月至次年1月可见，冬至前后是最佳观赏期。夕阳与桥身连成一线，金色阳光穿过桥孔，形成了今天图片中所见的璀璨景象。
+
+北京颐和园内坐落着十七孔桥；颐和园于1998年被列入联合国教科文组织《世界遗产名录》。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%86%ac%e8%87%b3&form=hpcapt&filters=HpDate:"20261221_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 22")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261222_KunmingSolstice"&FORM=HPQUIZ "必应主页测验 2026 12月 22")
+[下载480](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_800x480.jpg&rf=LaDigue_800x480.jpg "七孔桥，昆明湖，颐和园，北京，中国")
+[下载720](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1280x720.jpg&rf=LaDigue_1280x720.jpg "七孔桥，昆明湖，颐和园，北京，中国")
+[下载1080](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "七孔桥，昆明湖，颐和园，北京，中国")
+[下载UHD](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&rf=LaDigue_UHD.jpg "七孔桥，昆明湖，颐和园，北京，中国")
+
+---
 ### 12月21日：班夫的美景
 #### 梦莲湖，班夫国家公园，加拿大（© sara_winter/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1280x720.jpg&rf=LaDigue_1280x720.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
 [下载1080](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
 [下载UHD](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_UHD.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
-
----
-### 12月07日：冬日的静谧雪境
-#### 喀纳斯冬日雪景，新疆，中国（© HuanPhoto/Shutterstock）
-
-![冬日的静谧雪境](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_800x480.jpg&rf=LaDigue_800x480.jpg "冬日的静谧雪境")
-
-在中国传统文化中，大雪意味着仲冬时节正式拉开序幕。随着气温逐渐下降，雪花纷纷飘落，大地也进入静谧的休养时节。中国各地延续着丰富的冬日习俗：北方人家忙着腌制肉食、储藏冬菜，为寒冬做好准备；人们也会围坐一桌，品尝温热滋补的时令美食，在团聚中感受冬日的温情。从迎接初雪到围炉共享家常滋味，这些传统习俗承载着中国人顺应时节、珍惜生活的朴素智慧。
-
-大雪是中国传统二十四节气中的第二十一个节气，通常在每年12月7日前后到来。此时天气愈发寒冷，许多地区降雪渐多，天地间逐渐铺展出银装素裹的冬日景象。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%a4%a7%e9%9b%aa%e8%8a%82%e6%b0%94&form=hpcapt&filters=HpDate:"20261206_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 7")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261207_DaxueY26"&FORM=HPQUIZ "必应主页测验 2026 12月 7")
-[下载480](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_800x480.jpg&rf=LaDigue_800x480.jpg "喀纳斯冬日雪景，新疆，中国")
-[下载720](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1280x720.jpg&rf=LaDigue_1280x720.jpg "喀纳斯冬日雪景，新疆，中国")
-[下载1080](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "喀纳斯冬日雪景，新疆，中国")
-[下载UHD](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&rf=LaDigue_UHD.jpg "喀纳斯冬日雪景，新疆，中国")
 
 ---
