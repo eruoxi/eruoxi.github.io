@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月23日：披上璀璨灯饰
+#### 穹顶餐厅，爱丁堡，苏格兰（© Chris Mitchell Photography/Getty Images）
+
+![披上璀璨灯饰](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_800x480.jpg&rf=LaDigue_800x480.jpg "披上璀璨灯饰")
+
+成千上万盏闪烁的彩灯盘绕在爱丁堡穹顶餐厅高耸的立柱上，将其庄严的外立面装点成今天图片中所见的节日奇观。这座地标建筑曾是银行总部，还拥有镀金栏杆、拱形天花板和中央穹顶，其设计让人联想到繁忙都市中的一座古希腊神庙。如今，这座历史建筑已转型为餐饮场所，成为以精美节日布置闻名的人气餐厅和酒吧“穹顶”。每年，成千上万盏彩灯、花环和装饰品都会将这座宏伟建筑变成苏格兰首府最独具特色的节日景点之一。本季的装饰将展出至1月10日。
+
+爱丁堡穹顶于1996年在乔治街14号开业；该址曾是医师会馆和苏格兰商业银行所在地。
+
+[Bing搜索](https://cn.bing.com/search?q=%e7%a9%b9%e9%a1%b6+%e7%88%b1%e4%b8%81%e5%a0%a1+%e5%9c%a3%e8%af%9e%e8%8a%82&form=hpcapt&filters=HpDate:"20261222_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 23")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261223_EdinburghHoliday"&FORM=HPQUIZ "必应主页测验 2026 12月 23")
+[下载480](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_800x480.jpg&rf=LaDigue_800x480.jpg "穹顶餐厅，爱丁堡，苏格兰")
+[下载720](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1280x720.jpg&rf=LaDigue_1280x720.jpg "穹顶餐厅，爱丁堡，苏格兰")
+[下载1080](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "穹顶餐厅，爱丁堡，苏格兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_UHD.jpg "穹顶餐厅，爱丁堡，苏格兰")
+
+---
 ### 12月22日：最长之夜的金色光芒
 #### 七孔桥，昆明湖，颐和园，北京，中国（© bingdian/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1280x720.jpg&rf=LaDigue_1280x720.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
 [下载1080](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
 [下载UHD](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&rf=LaDigue_UHD.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
-
----
-### 12月08日：北极光之舞
-#### 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰（© Roberto Moiola/Getty Images）
-
-![北极光之舞](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_800x480.jpg&rf=LaDigue_800x480.jpg "北极光之舞")
-
-在北极圈以北，芬兰拉普兰漫长的冬夜为绚丽的北极光提供了一片漆黑的天幕。带电的太阳粒子撞击地球高层大气中的气体，便形成了这场夜空奇观。在这一地区，一年中大约有200个夜晚可以观赏到北极光。这里白雪覆盖的常青树林中，还生长着这个季节最为人熟悉的象征之一：圣诞树。在今天的图片中，莱维一棵覆满白雪的常青树上方，明亮的绿色光带掠过夜空，宛如雪景球中的冬日世界。
-
-在芬兰拉普兰，从统计数据来看，北极光活动在秋季和春季最活跃，尤其是在春分和秋分前后。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%9c%a3%e8%af%9e%e6%a0%91&form=hpcapt&filters=HpDate:"20261207_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 8")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261208_LaplandTree"&FORM=HPQUIZ "必应主页测验 2026 12月 8")
-[下载480](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_800x480.jpg&rf=LaDigue_800x480.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
-[下载720](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1280x720.jpg&rf=LaDigue_1280x720.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
-[下载1080](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
-[下载UHD](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_UHD.jpg "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰")
 
 ---
