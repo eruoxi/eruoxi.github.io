@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月24日：圣诞节前夜
+#### 圣诞集市上的雪花球，萨尔茨堡，奥地利（© George Pachantouris/Getty Images）
+
+![圣诞节前夜](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_800x480.jpg&rf=LaDigue_800x480.jpg "圣诞节前夜")
+
+对许多家庭而言，平安夜离不开一年一度的传统：享用经典佳肴、聆听熟悉的音乐和观看电影、交换礼物，或讲述故事。在奥地利的圣诞集市上，节日摊位摆满了装饰品、美食和今天图片中这样的雪花球，延续着传统的气息，也年复一年地留住了一丝节日的魔力。在这里的微型节日场景中，圣诞老人正把小礼物和糖果装进长袜。这一传统曾在克莱门特·克拉克·摩尔1823年的诗作《圣尼古拉的造访》中得到著名描写。距离圣诞节的早晨只剩几个小时，你仍有时间挂起自己的长袜，留下些饼干和牛奶，并戴上睡帽，准备今夜的冬日好眠。毕竟，圣诞老人正在赶来的路上。
+
+萨尔茨堡的圣诞集市传统可追溯至15世纪末在大教堂广场举办的“坦德尔集市”（Tandlmarkt）。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%b9%b3%e5%ae%89%e5%a4%9c&form=hpcapt&filters=HpDate:"20261223_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 24")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261224_SantaStockings"&FORM=HPQUIZ "必应主页测验 2026 12月 24")
+[下载480](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_800x480.jpg&rf=LaDigue_800x480.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
+[下载720](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1280x720.jpg&rf=LaDigue_1280x720.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
+[下载1080](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
+[下载UHD](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&rf=LaDigue_UHD.jpg "圣诞集市上的雪花球，萨尔茨堡，奥地利")
+
+---
 ### 12月23日：披上璀璨灯饰
 #### 穹顶餐厅，爱丁堡，苏格兰（© Chris Mitchell Photography/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1280x720.jpg&rf=LaDigue_1280x720.jpg "黎明时分的黇鹿，柴郡，英格兰")
 [下载1080](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "黎明时分的黇鹿，柴郡，英格兰")
 [下载UHD](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_UHD.jpg "黎明时分的黇鹿，柴郡，英格兰")
-
----
-### 12月09日：历史的金色光芒
-#### 阿波罗神庙，锡德古城，安塔利亚，土耳其（© ozgurdonmaz/Getty Images）
-
-![历史的金色光芒](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_800x480.jpg&rf=LaDigue_800x480.jpg "历史的金色光芒")
-
-在土耳其安塔利亚的地中海沿岸，古老的阿波罗神庙已矗立近2000年。神庙曾是希腊—罗马时期锡德古城的一部分，如今留存的石柱与遗迹，依然令人想起塑造了这座港口城市的古代文明。这座罗马神庙建于公元150年左右，供奉音乐、和谐与光明之神阿波罗，至今仍是当地著名的历史景点之一。在今天的图片中，历经数个世纪的石头在金色灯光和暮色中的蓝色天空下熠熠生辉，让过去与现在在充满氛围感的画面中相遇。
-
-在锡德古城的阿波罗神庙附近，锡德古城博物馆设于一座古浴场内，陈列着在城中及周边地区发掘的雕塑。
-
-[Bing搜索](https://cn.bing.com/search?q=%e9%98%bf%e6%b3%a2%e7%bd%97%e7%a5%9e%e5%ba%99+%e5%ae%89%e5%a1%94%e5%88%a9%e4%ba%9a&form=hpcapt&filters=HpDate:"20261208_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 9")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261209_TempleApollo"&FORM=HPQUIZ "必应主页测验 2026 12月 9")
-[下载480](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_800x480.jpg&rf=LaDigue_800x480.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
-[下载720](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1280x720.jpg&rf=LaDigue_1280x720.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
-[下载1080](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
-[下载UHD](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&rf=LaDigue_UHD.jpg "阿波罗神庙，锡德古城，安塔利亚，土耳其")
 
 ---
