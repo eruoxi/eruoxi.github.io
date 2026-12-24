@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月25日：节日快乐！
+#### 冬日里的驯鹿，拉普兰大区，芬兰（© Oliver Borchert/Shutterstock）
+
+![节日快乐！](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_800x480.jpg&rf=LaDigue_800x480.jpg "节日快乐！")
+
+这只小驯鹿从芬兰拉普兰大区的树林里探出头来，走在结冰的地面上也毫不费力。
+
+驯鹿是鹿科中唯一雌雄通常都长角的动物，不过成年雌鹿的角比成年雄鹿的小。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%9c%a3%e8%af%9e%e8%8a%82&form=hpcapt&filters=HpDate:"20261224_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 25")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261225_LittleReindeer"&FORM=HPQUIZ "必应主页测验 2026 12月 25")
+[下载480](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_800x480.jpg&rf=LaDigue_800x480.jpg "冬日里的驯鹿，拉普兰大区，芬兰")
+[下载720](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1280x720.jpg&rf=LaDigue_1280x720.jpg "冬日里的驯鹿，拉普兰大区，芬兰")
+[下载1080](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "冬日里的驯鹿，拉普兰大区，芬兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&rf=LaDigue_UHD.jpg "冬日里的驯鹿，拉普兰大区，芬兰")
+
+---
 ### 12月24日：圣诞节前夜
 #### 圣诞集市上的雪花球，萨尔茨堡，奥地利（© George Pachantouris/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1280x720.jpg&rf=LaDigue_1280x720.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
 [下载1080](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
 [下载UHD](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&rf=LaDigue_UHD.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
-
----
-### 12月10日：荒野的呼吸
-#### 黎明时分的黇鹿，柴郡，英格兰（© Ben Hall/Nature Picture Library）
-
-![荒野的呼吸](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_800x480.jpg&rf=LaDigue_800x480.jpg "荒野的呼吸")
-
-在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。
-
-黇鹿并非英国原生物种：罗马人将它们引入英国，诺曼征服之前它们又被重新引入。
-
-[Bing搜索](https://cn.bing.com/search?q=%e9%bb%87%e9%b9%bf&form=hpcapt&filters=HpDate:"20261209_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 10")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261210_CheshireDeer"&FORM=HPQUIZ "必应主页测验 2026 12月 10")
-[下载480](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_800x480.jpg&rf=LaDigue_800x480.jpg "黎明时分的黇鹿，柴郡，英格兰")
-[下载720](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1280x720.jpg&rf=LaDigue_1280x720.jpg "黎明时分的黇鹿，柴郡，英格兰")
-[下载1080](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "黎明时分的黇鹿，柴郡，英格兰")
-[下载UHD](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_UHD.jpg "黎明时分的黇鹿，柴郡，英格兰")
 
 ---
