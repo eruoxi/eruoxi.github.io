@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月26日：去户外透透气
+#### 峰区国家公园，德比郡，英格兰（© Pete Rowbottom/Getty Images）
+
+![去户外透透气](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_800x480.jpg&rf=LaDigue_800x480.jpg "去户外透透气")
+
+先松一口气。圣诞节已经过去，周末也到了，正好放松一下、缓缓劲，再享用些节日剩下的美食。在英国、加拿大等国，12月26日是节礼日，人们会看体育比赛、逛商店，也会和家人共度时光。关于节日名称的由来，有好几种说法。其中一种流传较广的说法是，过去富人有把礼物装在盒子里送给家仆或有需要的人的传统。
+
+1951年4月17日，峰区国家公园正式设立，成为英国首个国家公园。
+
+[Bing搜索](https://cn.bing.com/search?q=%e8%8b%b1%e6%a0%bc%e5%85%b0%e5%b3%b0%e5%8c%ba%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&filters=HpDate:"20261225_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 26")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261226_DerbyshireSnow"&FORM=HPQUIZ "必应主页测验 2026 12月 26")
+[下载480](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_800x480.jpg&rf=LaDigue_800x480.jpg "峰区国家公园，德比郡，英格兰")
+[下载720](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1280x720.jpg&rf=LaDigue_1280x720.jpg "峰区国家公园，德比郡，英格兰")
+[下载1080](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "峰区国家公园，德比郡，英格兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg&rf=LaDigue_UHD.jpg "峰区国家公园，德比郡，英格兰")
+
+---
 ### 12月25日：节日快乐！
 #### 冬日里的驯鹿，拉普兰大区，芬兰（© Oliver Borchert/Shutterstock）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1280x720.jpg&rf=LaDigue_1280x720.jpg "一品红植株")
 [下载1080](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "一品红植株")
 [下载UHD](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&rf=LaDigue_UHD.jpg "一品红植株")
-
----
-### 12月11日：礼赞大自然的巨人
-#### 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度（© anand purohit/Getty Images）
-
-![礼赞大自然的巨人](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_800x480.jpg&rf=LaDigue_800x480.jpg "礼赞大自然的巨人")
-
-欢迎来到喜马拉雅山脉。这里不仅坐落着世界上一些最高的山峰，还生活着逾5000万人。这条山脉绵延约1500英里，横跨五个国家；从山麓的热带气候区，到珠穆朗玛峰和乔戈里峰（K2）严酷而冰封的峰顶，气温变化极大。这片壮观的山脉也是多条大河与数千条冰川的源头。然而，随着气候变化，冰川不断消融，冰川湖也越来越不稳定，给山区居民带来了新的危险。
-
-联合国自2003年以来每年于12月11日纪念国际山岳日，以唤起人们对山区社区和生态系统的关注。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%9b%bd%e9%99%85%e5%b1%b1%e5%b2%b3%e6%97%a5&form=hpcapt&filters=HpDate:"20261210_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 11")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261211_ChoptaTrek"&FORM=HPQUIZ "必应主页测验 2026 12月 11")
-[下载480](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_800x480.jpg&rf=LaDigue_800x480.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
-[下载720](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1280x720.jpg&rf=LaDigue_1280x720.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
-[下载1080](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
-[下载UHD](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&rf=LaDigue_UHD.jpg "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度")
 
 ---
