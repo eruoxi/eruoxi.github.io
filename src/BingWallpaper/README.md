@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月27日：冰山诞生的地方
+#### 北极光，伊卢利萨特上空，格陵兰岛（© nevereverro/Getty Images）
+
+![冰山诞生的地方](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_800x480.jpg&rf=LaDigue_800x480.jpg "冰山诞生的地方")
+
+这幅北极地区的夜景拍摄于格陵兰岛西岸的伊卢利萨特。这座小城有约5000名居民，雪橇犬的数量也差不多。这里看似宁静，却是观看世界上最富变化、最壮观的自然景象之一的绝佳地点。小城坐落在伊卢利萨特冰湾边上。冰湾宛如一条巨大的冰河，一座座巨型冰山从世界上最活跃的冰川之一崩离后，沿着冰湾漂向大海。有些冰山大得能在湾里卡上好几年，高高耸立在过往船只上方，有时还会猛然翻转。近距离看去，场面蔚为壮观。而这一切，就发生在北极光下静静入睡的小城家门口。
+
+2004年，伊卢利萨特冰湾成为格陵兰岛首个被列入联合国教科文组织《世界遗产名录》的地点。
+
+[Bing搜索](https://cn.bing.com/search?q=%e4%bc%8a%e5%8d%a2%e5%88%a9%e8%90%a8%e7%89%b9&form=hpcapt&filters=HpDate:"20261226_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 27")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261227_GreenlandAurora"&FORM=HPQUIZ "必应主页测验 2026 12月 27")
+[下载480](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_800x480.jpg&rf=LaDigue_800x480.jpg "北极光，伊卢利萨特上空，格陵兰岛")
+[下载720](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1280x720.jpg&rf=LaDigue_1280x720.jpg "北极光，伊卢利萨特上空，格陵兰岛")
+[下载1080](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "北极光，伊卢利萨特上空，格陵兰岛")
+[下载UHD](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&rf=LaDigue_UHD.jpg "北极光，伊卢利萨特上空，格陵兰岛")
+
+---
 ### 12月26日：去户外透透气
 #### 峰区国家公园，德比郡，英格兰（© Pete Rowbottom/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1280x720.jpg&rf=LaDigue_1280x720.jpg "夕阳下的冰岛马")
 [下载1080](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "夕阳下的冰岛马")
 [下载UHD](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg "夕阳下的冰岛马")
-
----
-### 12月12日：礼赞节日宠儿
-#### 一品红植株（© egiadone/Getty Images）
-
-![礼赞节日宠儿](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_800x480.jpg&rf=LaDigue_800x480.jpg "礼赞节日宠儿")
-
-乍看之下，我们仿佛正凝视着一朵硕大红花的花心，但这株喜气洋洋的盆栽植物并非看上去那样。一品红的红色“花瓣”其实是一种特殊的叶片，叫作苞片，它们环绕着中央细小的花朵。
-
-阿兹特克人曾用一品红制作红色染料，也将其用作退烧药。
-
-[Bing搜索](https://cn.bing.com/search?q=%e4%b8%80%e5%93%81%e7%ba%a2%e6%a4%8d%e6%a0%aa&form=hpcapt&filters=HpDate:"20261211_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 12")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261212_PoinsettiaSparkle"&FORM=HPQUIZ "必应主页测验 2026 12月 12")
-[下载480](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_800x480.jpg&rf=LaDigue_800x480.jpg "一品红植株")
-[下载720](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1280x720.jpg&rf=LaDigue_1280x720.jpg "一品红植株")
-[下载1080](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "一品红植株")
-[下载UHD](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&rf=LaDigue_UHD.jpg "一品红植株")
 
 ---
