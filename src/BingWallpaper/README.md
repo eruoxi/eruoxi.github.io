@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月28日：砂岩上的雕刻
+#### 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度（© ImagesofIndia/Shutterstock）
+
+![砂岩上的雕刻](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_800x480.jpg&rf=LaDigue_800x480.jpg "砂岩上的雕刻")
+
+这些雕刻繁复的墙壁和石柱，位于印度中部一座规模宏大的古堡内的萨斯巴胡神庙。这对神庙据信建于11世纪末，虽在后来的战争和入侵中受损，游客至今仍能欣赏它们的艺术之美：砂岩雕成的细致塑像与华丽石柱，都是印度神庙雕刻的佳作。神庙是历史更久的瓜廖尔堡建筑群的一部分。堡垒建在一座平顶砂岩山上，比中央邦的瓜廖尔市高出近330英尺。据推测，早在5世纪，这里就已被用作堡垒；从这个居高临下的位置，人们见证了千余年来各个帝国的兴衰。
+
+印度瓜廖尔堡的一处石刻保留了数字“0”的早期用例：270和50。
+
+[Bing搜索](https://cn.bing.com/search?q=%e4%b8%ad%e5%a4%ae%e9%82%a6%e7%93%9c%e5%bb%96%e5%b0%94%e5%a0%a1&form=hpcapt&filters=HpDate:"20261227_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 28")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261228_GwaliorTemple"&FORM=HPQUIZ "必应主页测验 2026 12月 28")
+[下载480](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_800x480.jpg&rf=LaDigue_800x480.jpg "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度")
+[下载720](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1280x720.jpg&rf=LaDigue_1280x720.jpg "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度")
+[下载1080](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度")
+[下载UHD](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&rf=LaDigue_UHD.jpg "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度")
+
+---
 ### 12月27日：冰山诞生的地方
 #### 北极光，伊卢利萨特上空，格陵兰岛（© nevereverro/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1280x720.jpg&rf=LaDigue_1280x720.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
 [下载1080](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
 [下载UHD](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
-
----
-### 12月13日：身形虽小，强健坚韧
-#### 夕阳下的冰岛马（© Jude Limage/Getty Images）
-
-![身形虽小，强健坚韧](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_800x480.jpg&rf=LaDigue_800x480.jpg "身形虽小，强健坚韧")
-
-冬天来临，这些冰岛马凭借短小却有力的步伐从容应对寒意。厚实的被毛和紧凑的体型，让它们在故乡经受住了数百年的强风与暴风雪。它们步履稳健，能穿越险峻地形：既能涉过冰川河流，也能驮着骑手走过冰岛的熔岩原和高地山谷。
-
-公元982年，冰岛禁止进口其他品种的马。
-
-[Bing搜索](https://cn.bing.com/search?q=%e5%86%b0%e5%b2%9b%e9%a9%ac&form=hpcapt&filters=HpDate:"20261212_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 13")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261213_FourGait"&FORM=HPQUIZ "必应主页测验 2026 12月 13")
-[下载480](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_800x480.jpg&rf=LaDigue_800x480.jpg "夕阳下的冰岛马")
-[下载720](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1280x720.jpg&rf=LaDigue_1280x720.jpg "夕阳下的冰岛马")
-[下载1080](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "夕阳下的冰岛马")
-[下载UHD](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg "夕阳下的冰岛马")
 
 ---
