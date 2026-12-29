@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月29日：初尝巧克力山
+#### 巧克力山，薄荷岛，菲律宾（© Maciej Rutkowski/Getty Images）
+
+![初尝巧克力山](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_800x480.jpg&rf=LaDigue_800x480.jpg "初尝巧克力山")
+
+巧克力山散布在薄荷岛这片郁郁葱葱的土地上，是菲律宾最引人注目的自然奇观之一。数百座形状出奇一致的圆锥形山丘延伸到视野尽头，有些高达390英尺。旱季一到，山丘上的草就变成可可色，这也正是巧克力山名字的由来；等雨水回来，山丘又会恢复青绿。据推测，地壳运动将古珊瑚礁形成的石灰岩从海床抬升，随后，雨水和侵蚀作用历经数百万年，把它们塑造成这些形似鼹鼠土堆的小山丘。你或许更愿意相信当地传说：这些山丘是巨人打斗时互掷的巨石留下的，或是一个伤心的巨人落下的眼泪。
+
+1997年7月1日，菲律宾以总统公告将薄荷省的巧克力山及其周边地区划定为自然纪念地。
+
+[Bing搜索](https://cn.bing.com/search?q=%e8%8f%b2%e5%be%8b%e5%ae%be%e8%96%84%e8%8d%b7%e5%b2%9b%e5%b7%a7%e5%85%8b%e5%8a%9b%e5%b1%b1&form=hpcapt&filters=HpDate:"20261228_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 29")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261229_BoholHills"&FORM=HPQUIZ "必应主页测验 2026 12月 29")
+[下载480](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_800x480.jpg&rf=LaDigue_800x480.jpg "巧克力山，薄荷岛，菲律宾")
+[下载720](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1280x720.jpg&rf=LaDigue_1280x720.jpg "巧克力山，薄荷岛，菲律宾")
+[下载1080](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "巧克力山，薄荷岛，菲律宾")
+[下载UHD](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg "巧克力山，薄荷岛，菲律宾")
+
+---
 ### 12月28日：砂岩上的雕刻
 #### 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度（© ImagesofIndia/Shutterstock）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1280x720.jpg&rf=LaDigue_1280x720.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
 [下载1080](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
 [下载UHD](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&rf=LaDigue_UHD.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
-
----
-### 12月14日：观鸟爱好者，集合！
-#### 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国（© Marie Read/Minden Pictures）
-
-![观鸟爱好者，集合！](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_800x480.jpg&rf=LaDigue_800x480.jpg "观鸟爱好者，集合！")
-
-一只白腰朱顶雀落在桤木枝上寻找食物，为这幅冬日景象增添了一抹亮色。在北方食物匮乏的某些年份，这些体型小巧的冬季雀鸟会大群飞抵加拿大各地和美国北部。人们有时能在自家后院的喂鸟器旁看到它们；它们也是眼光敏锐的观鸟爱好者在今天开始的奥杜邦圣诞节鸟类统计中追踪的数百种鸟类之一。这项活动汇集了数千名志愿者，他们在12月14日至1月5日之间，选定所在地区指定的一天，记录自己看到或听到的每一种鸟。从美洲隼到斑尾鵟，数百种鸟类都会被纳入统计，帮助人们追踪鸟类种群数量和迁徙模式。
-
-白腰朱顶雀在北极地区筑巢；在种群数量激增或食物短缺引发的鸟类大量迁入年份，它们会成群抵达加拿大和美国北部。
-
-[Bing搜索](https://cn.bing.com/search?q=%e6%9c%b1%e9%a1%b6%e9%9b%80&form=hpcapt&filters=HpDate:"20261213_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 14")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261214_CarduelisFlammea"&FORM=HPQUIZ "必应主页测验 2026 12月 14")
-[下载480](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_800x480.jpg&rf=LaDigue_800x480.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
-[下载720](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1280x720.jpg&rf=LaDigue_1280x720.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
-[下载1080](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
-[下载UHD](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国")
 
 ---
