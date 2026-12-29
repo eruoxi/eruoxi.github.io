@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月30日：云端堡垒
+#### 卡拉肖堡，阿布鲁佐大区，意大利（© Robert Harding/Adobe Stock）
+
+![云端堡垒](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_800x480.jpg&rf=LaDigue_800x480.jpg "云端堡垒")
+
+暮色降临亚平宁山脉，一座中世纪小村依偎在意大利海拔最高的堡垒之一脚下。1703年，一场破坏性极强的地震重创了卡拉肖堡和卡拉肖古村，如今两处大多已废弃。不过，徒步者和游客仍会跋涉前来探访这处位于拉奎拉省、海拔约4790英尺的古迹。堡垒最初可能是公元1000年前后建起的一座瞭望塔。此后几个世纪，随着周边聚落发展，塔楼逐步加固为堡垒。不过，既然没有入侵者需要抵御，堡垒更可能是用来守护牧羊人驱赶羊群往返高山牧场与平原的路线。地震后，村民搬到了山坡更低处，留下逐渐坍塌的中世纪建筑。堡垒和部分建筑已得到一定程度的加固，其余虽已残破，却仍显庄重。
+
+米歇尔·菲佛和鲁特格尔·哈尔主演的奇幻电影《鹰狼传奇》的部分场景在卡拉肖堡取景。
+
+[Bing搜索](https://cn.bing.com/search?q=%e6%84%8f%e5%a4%a7%e5%88%a9%e9%98%bf%e5%b8%83%e9%b2%81%e4%bd%90%e5%a4%a7%e5%8c%ba&form=hpcapt&filters=HpDate:"20261229_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 30")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261230_CastleCalascio"&FORM=HPQUIZ "必应主页测验 2026 12月 30")
+[下载480](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_800x480.jpg&rf=LaDigue_800x480.jpg "卡拉肖堡，阿布鲁佐大区，意大利")
+[下载720](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1280x720.jpg&rf=LaDigue_1280x720.jpg "卡拉肖堡，阿布鲁佐大区，意大利")
+[下载1080](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "卡拉肖堡，阿布鲁佐大区，意大利")
+[下载UHD](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg "卡拉肖堡，阿布鲁佐大区，意大利")
+
+---
 ### 12月29日：初尝巧克力山
 #### 巧克力山，薄荷岛，菲律宾（© Maciej Rutkowski/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1280x720.jpg&rf=LaDigue_1280x720.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
 [下载1080](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
 [下载UHD](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
-
----
-### 12月15日：黑森林中的璀璨灯火
-#### 圣诞集市，拉芬纳峡谷，黑森林，德国（© Arnulf Hettrich/Getty Images）
-
-![黑森林中的璀璨灯火](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_800x480.jpg&rf=LaDigue_800x480.jpg "黑森林中的璀璨灯火")
-
-其他圣诞集市多设在商店和教堂环绕的城镇广场，而今天图片中的集市则坐落在德国西南部巴登-符腾堡州拉芬纳峡谷陡峭而林木葱郁的山坡间。这个小集市依偎在黑森林腹地一座高耸的铁路高架桥拱券下，商贩在此售卖木制玩具、布谷鸟钟和其他当地手工艺品。美食爱好者可以循着香气来到摆满黑森林特色美食的摊位，品尝暖心美食，再喝上一杯热红酒、热巧克力或苹果酒。夜幕降临后，拉芬纳桥的拱券亮起不同颜色的灯光，为这片节日景象增添光彩；火车尚未隆隆驶过头顶，汽笛声便已沿峡谷回荡，宣告它的到来。
-
-德国黑森林的拉文纳峡谷圣诞集市旁，是一座高40米、属于地狱谷铁路的铁路高架桥。
-
-[Bing搜索](https://cn.bing.com/search?q=%e6%8b%89%e8%8a%ac%e7%ba%b3%e5%b3%a1%e8%b0%b7%e5%9c%a3%e8%af%9e%e9%9b%86%e5%b8%82&form=hpcapt&filters=HpDate:"20261214_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 15")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261215_BlackForest"&FORM=HPQUIZ "必应主页测验 2026 12月 15")
-[下载480](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_800x480.jpg&rf=LaDigue_800x480.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
-[下载720](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1280x720.jpg&rf=LaDigue_1280x720.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
-[下载1080](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
-[下载UHD](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&rf=LaDigue_UHD.jpg "圣诞集市，拉芬纳峡谷，黑森林，德国")
 
 ---
