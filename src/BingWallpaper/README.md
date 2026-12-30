@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 12月31日：再见，2026！
+#### 跨年夜午夜的大本钟，伦敦，英格兰（© oversnap/Getty Images）
+
+![再见，2026！](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_800x480.jpg&rf=LaDigue_800x480.jpg "再见，2026！")
+
+午夜钟声响起，旧的一年落下帷幕。大本钟的钟声是伦敦庆祝活动的一大标志，也拉开了盛大烟花表演的序幕，焰火随即点亮城市天际线。自1863年以来，英国国会大厦附近这座著名的钟楼一直为伦敦市民报时；而从1923年起，跨年夜的钟声通过广播传得更远，邀请世界各地的人们在分针走向12点时一同倒数。无论你以焰火告别旧年，唱起《友谊地久天长》，观看时报广场水晶球降落仪式，还是参与世界各地数不尽的其他跨年传统，我们都祝你新年快乐。明年见！
+
+在大本钟所在钟楼的大钟钟摆上加放一枚英国货币十进制改革前的便士，时钟每天就会多走0.4秒。
+
+[Bing搜索](https://cn.bing.com/search?q=%e8%b7%a8%e5%b9%b4%e5%a4%9c&form=hpcapt&filters=HpDate:"20261230_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 31")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261231_LondonNYE"&FORM=HPQUIZ "必应主页测验 2026 12月 31")
+[下载480](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_800x480.jpg&rf=LaDigue_800x480.jpg "跨年夜午夜的大本钟，伦敦，英格兰")
+[下载720](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1280x720.jpg&rf=LaDigue_1280x720.jpg "跨年夜午夜的大本钟，伦敦，英格兰")
+[下载1080](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "跨年夜午夜的大本钟，伦敦，英格兰")
+[下载UHD](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&rf=LaDigue_UHD.jpg "跨年夜午夜的大本钟，伦敦，英格兰")
+
+---
 ### 12月30日：云端堡垒
 #### 卡拉肖堡，阿布鲁佐大区，意大利（© Robert Harding/Adobe Stock）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1280x720.jpg&rf=LaDigue_1280x720.jpg "第一只见川桥梁，福岛县，日本")
 [下载1080](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "第一只见川桥梁，福岛县，日本")
 [下载UHD](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&rf=LaDigue_UHD.jpg "第一只见川桥梁，福岛县，日本")
-
----
-### 12月16日：白雪与山辉
-#### 日出时的云杉林与群山，波克卢卡，斯洛文尼亚（© 24K-Production/Alamy）
-
-![白雪与山辉](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_800x480.jpg&rf=LaDigue_800x480.jpg "白雪与山辉")
-
-在阿尔卑斯山脉的东南端，特里格拉夫山海拔高达9396英尺，是斯洛文尼亚的最高峰。在这个将徒步和登山视为自身传统组成部分的国家，登上这座国家象征性的山峰是一项成人礼般的历练。图片中的特里格拉夫山地高耸于波克卢卡广袤的云杉林之上；波克卢卡是一片横跨朱利安阿尔卑斯山脉这一地区的高原。斯洛文尼亚超过一半的国土被森林覆盖。
-
-在波克柳卡高原，戈雷列克泥炭沼泽步道长约1公里，设有五处信息点，并在湿地段铺设木质栈道。
-
-[Bing搜索](https://cn.bing.com/search?q=%e6%b3%a2%e5%85%8b%e5%8d%a2%e5%8d%a1&form=hpcapt&filters=HpDate:"20261215_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 16")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261216_Pokljuka"&FORM=HPQUIZ "必应主页测验 2026 12月 16")
-[下载480](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_800x480.jpg&rf=LaDigue_800x480.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
-[下载720](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1280x720.jpg&rf=LaDigue_1280x720.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
-[下载1080](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
-[下载UHD](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg "日出时的云杉林与群山，波克卢卡，斯洛文尼亚")
 
 ---
