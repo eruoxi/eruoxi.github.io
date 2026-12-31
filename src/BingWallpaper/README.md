@@ -1,4 +1,21 @@
 ## Bing Wallpaper(最近15天)
+### 01月01日：新年小憩
+#### 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚（© Photoservice/Getty Images Plus）
+
+![新年小憩](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_800x480.jpg&rf=LaDigue_800x480.jpg "新年小憩")
+
+狮子也许是热带草原上的霸主，但连这些大猫也需要时间休息、恢复体力。虽然狮子大部分时间都待在地面上，塞伦盖蒂国家公园的狮子却也很会爬树。无论是为了躲避叮咬的昆虫、占据高处观察猎物，还是像今天图片中的狮群一样，把吼声换成鼾声，在塞伦盖蒂各处的树梢上都常能看到狮子。有游客曾看到多达12只狮子在同一棵金合欢类树上休息。要是你的元旦也过得这般悠闲，这群狮子可就和你想到一块儿去了。有时，新一年的最好开场，就是放慢脚步，舒服地歇一歇，为新年里不知会遇到的种种冒险养足精神。
+
+雄狮和雌狮都会用吼声宣示领地。它们的吼声最远可传到5英里外。
+
+[Bing搜索](https://cn.bing.com/search?q=%e5%85%83%e6%97%a6&form=hpcapt&filters=HpDate:"20261231_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2027 1月 1")
+[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20270101_TreeLions"&FORM=HPQUIZ "必应主页测验 2027 1月 1")
+[下载480](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_800x480.jpg&rf=LaDigue_800x480.jpg "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚")
+[下载720](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1280x720.jpg&rf=LaDigue_1280x720.jpg "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚")
+[下载1080](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚")
+[下载UHD](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg&rf=LaDigue_UHD.jpg "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚")
+
+---
 ### 12月31日：再见，2026！
 #### 跨年夜午夜的大本钟，伦敦，英格兰（© oversnap/Getty Images）
 
@@ -235,22 +252,5 @@
 [下载720](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1280x720.jpg&rf=LaDigue_1280x720.jpg "韦内雷港，拉斯佩齐亚，意大利")
 [下载1080](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "韦内雷港，拉斯佩齐亚，意大利")
 [下载UHD](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&rf=LaDigue_UHD.jpg "韦内雷港，拉斯佩齐亚，意大利")
-
----
-### 12月17日：沿途皆是风景
-#### 第一只见川桥梁，福岛县，日本（© iStock/Getty Images Plus）
-
-![沿途皆是风景](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_800x480.jpg&rf=LaDigue_800x480.jpg "沿途皆是风景")
-
-欢迎来到日本降雪最多的地区之一。在这里，这列小火车载着乘客穿越84英里崎岖的山地风光。只见线穿过福岛县一些最偏远的乡村地区，随后进入毗邻的新潟；两地都位于日本最大的岛屿本州岛上。
-
-2011年7月的暴雨导致只见线部分路段停运；2022年10月1日，该线恢复全线运行。
-
-[Bing搜索](https://cn.bing.com/search?q=%e6%97%a5%e6%9c%ac%e5%8f%aa%e8%a7%81%e7%ba%bf&form=hpcapt&filters=HpDate:"20261216_1600"+mgzv3configlist:"BingQA_Encyclopedia_Layout" "Bing Wallpaper 2026 12月 17")
-[必应主页测验](https://cn.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:"HPQuiz_20261217_TadamiLineTrain"&FORM=HPQUIZ "必应主页测验 2026 12月 17")
-[下载480](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_800x480.jpg&rf=LaDigue_800x480.jpg "第一只见川桥梁，福岛县，日本")
-[下载720](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1280x720.jpg&rf=LaDigue_1280x720.jpg "第一只见川桥梁，福岛县，日本")
-[下载1080](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg "第一只见川桥梁，福岛县，日本")
-[下载UHD](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&rf=LaDigue_UHD.jpg "第一只见川桥梁，福岛县，日本")
 
 ---
